@@ -67,8 +67,24 @@ function mountRendered(block: HTMLElement, svg: string): void {
   wrapper.innerHTML = stripSvgWebFonts(svg);
   const svgEl = wrapper.querySelector("svg");
   if (svgEl) {
-    svgEl.style.maxWidth = "100%";
-    svgEl.style.height = "auto";
+    const vb = (svgEl.getAttribute("viewBox") || "")
+      .trim()
+      .split(/[\s,]+/)
+      .map(Number);
+    const vbW = vb.length === 4 ? vb[2] : 0;
+    const vbH = vb.length === 4 ? vb[3] : 0;
+    if (vbW > 0 && vbH > 0 && vbW / vbH > 2.8) {
+      // Wide horizontal pipeline: keep a readable minimum height (>=165px) with smooth horizontal scroll
+      const targetWidth = Math.min(Math.max(Math.round((175 / vbH) * vbW), 920), 1750);
+      svgEl.style.width = `${targetWidth}px`;
+      svgEl.style.minWidth = `${targetWidth}px`;
+      svgEl.style.maxWidth = "none";
+      svgEl.style.height = "auto";
+      wrapper.style.justifyContent = "flex-start";
+    } else {
+      svgEl.style.maxWidth = "100%";
+      svgEl.style.height = "auto";
+    }
   }
   wrapper.addEventListener("click", () => openSvgZoomOverlay(wrapper.innerHTML));
   block.parentNode?.replaceChild(wrapper, block);

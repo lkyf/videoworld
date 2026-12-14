@@ -27,6 +27,75 @@ const SIGNALS: Array<{ re: RegExp; en: string; zh: string }> = [
   { re: /dit|diffusion\s*transformer|flow\s*matching|causal\s*vae|cogvideo|wan/i, en: "Video DiT", zh: "视频扩散Transformer" },
 ];
 
+export function hasLiveBackendApi(): boolean {
+  if (process.env.NEXT_PUBLIC_BASE_PATH) return false;
+  if (typeof window !== "undefined" && window.location.hostname.endsWith("github.io")) {
+    return false;
+  }
+  return true;
+}
+
+/** Enriches a bare arXiv / GitHub / HuggingFace URL via public CORS APIs before scoring. */
+export async function enrichAndTriageUrl(input: {
+  url: string;
+  title?: string;
+  description?: string;
+  note?: string;
+}): Promise<QueueItem> {
+  const url = input.url.trim();
+  let title = (input.title || "").trim();
+  let description = (input.description || "").trim();
+  let stars = 0;
+
+  if (!title || !description) {
+    try {
+      const ghMatch = url.match(/github\.com\/([^/\s]+)\/([^/\s?#]+)/i);
+      const hfMatch = url.match(/huggingface\.co\/([^/\s]+\/[^/\s?#]+)/i);
+      const axMatch = url.match(/arxiv\.org\/(?:abs|pdf|html)\/(\d{4}\.\d+)/i);
+
+      if (ghMatch) {
+        const res = await fetch(`https://api.github.com/repos/${ghMatch[1]}/${ghMatch[2]}`, {
+          signal: AbortSignal.timeout(3000),
+        });
+        if (res.ok) {
+          const j = await res.json();
+          title = title || j.full_name || "";
+          description = description || j.description || "";
+          stars = j.stargazers_count || 0;
+        }
+      } else if (hfMatch) {
+        const res = await fetch(`https://huggingface.co/api/models/${hfMatch[1]}`, {
+          signal: AbortSignal.timeout(3000),
+        });
+        if (res.ok) {
+          const j = await res.json();
+          title = title || j.id || "";
+          description =
+            description ||
+            `${j.pipeline_tag || "video-generation"} ${(j.tags || []).slice(0, 6).join(" ")}`;
+          stars = (j.likes || 0) * 4;
+        }
+      } else if (axMatch) {
+        const aid = axMatch[1];
+        const res = await fetch(
+          `https://api.semanticscholar.org/graph/v1/paper/ARXIV:${aid}?fields=title,abstract,citationCount`,
+          { signal: AbortSignal.timeout(3000) }
+        );
+        if (res.ok) {
+          const j = await res.json();
+          title = title || j.title || `arXiv:${aid}`;
+          description = description || (j.abstract || "").slice(0, 360);
+          stars = (j.citationCount || 0) * 5;
+        }
+      }
+    } catch {
+      // Best-effort enrichment; fall back gracefully to URL heuristics
+    }
+  }
+
+  return clientTriageUrl({ url, title, description, note: input.note, stars });
+}
+
 export function clientTriageUrl(input: {
   url: string;
   title?: string;

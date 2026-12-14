@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { clientTriageUrl } from "@/lib/clientTriage";
+import { clientTriageUrl, hasLiveBackendApi } from "@/lib/clientTriage";
 import { localizedTags, type Lang } from "@/lib/i18n";
 import type { QueueItem } from "@/lib/types";
 
@@ -90,11 +90,13 @@ export default function TriageWorkbench({
     persist(next);
 
     // Best-effort sync with FastAPI backend when running locally
-    fetch(`/api/queue/${item.id}/${action}`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ reason }),
-    }).catch(() => {});
+    if (hasLiveBackendApi()) {
+      fetch(`/api/queue/${item.id}/${action}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ reason }),
+      }).catch(() => {});
+    }
   };
 
   const batchConfirmAll = () => {

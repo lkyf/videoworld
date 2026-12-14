@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { clientTriageUrl } from "@/lib/clientTriage";
+import { enrichAndTriageUrl, hasLiveBackendApi } from "@/lib/clientTriage";
 import type { Lang } from "@/lib/i18n";
 import type { QueueItem } from "@/lib/types";
 
@@ -99,27 +99,29 @@ export default function ConsultationHub({ lang }: { lang: Lang }) {
       createdAt: new Date().toISOString(),
     };
 
-    try {
-      const res = await fetch("/api/consultations", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: record.name,
-          organization: record.organization || undefined,
-          email: record.email,
-          topic: record.topic,
-          budget_or_stage: record.stage || undefined,
-          message: record.message,
-          reference_url: record.referenceUrl || undefined,
-          lang,
-        }),
-      });
-      if (res.ok) {
-        const j = await res.json();
-        record.id = j.id || record.id;
+    if (hasLiveBackendApi()) {
+      try {
+        const res = await fetch("/api/consultations", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name: record.name,
+            organization: record.organization || undefined,
+            email: record.email,
+            topic: record.topic,
+            budget_or_stage: record.stage || undefined,
+            message: record.message,
+            reference_url: record.referenceUrl || undefined,
+            lang,
+          }),
+        });
+        if (res.ok) {
+          const j = await res.json();
+          record.id = j.id || record.id;
+        }
+      } catch {
+        // Static fallback persists cleanly in browser storage
       }
-    } catch {
-      // Static GitHub Pages fallback persists cleanly in browser storage
     }
 
     const updated = [record, ...consultations];
@@ -147,7 +149,7 @@ export default function ConsultationHub({ lang }: { lang: Lang }) {
       return;
     }
 
-    const scored = clientTriageUrl({
+    const scored = await enrichAndTriageUrl({
       url: u,
       title: sigTitle,
       description: sigDesc,
@@ -162,11 +164,13 @@ export default function ConsultationHub({ lang }: { lang: Lang }) {
       localStorage.setItem(QUEUE_STORAGE_KEY, JSON.stringify([scored, ...filtered]));
     } catch {}
 
-    fetch("/api/queue/submit", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ url: u, title: sigTitle, description: sigDesc }),
-    }).catch(() => {});
+    if (hasLiveBackendApi()) {
+      fetch("/api/queue/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ url: u, title: scored.title, description: scored.summary }),
+      }).catch(() => {});
+    }
 
     setSigUrl("");
     setSigTitle("");
@@ -188,6 +192,7 @@ export default function ConsultationHub({ lang }: { lang: Lang }) {
     let position = 1;
     let status = "added";
     try {
+      if (!hasLiveBackendApi()) throw new Error("static");
       const res = await fetch("/api/waitlist", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -478,7 +483,7 @@ export default function ConsultationHub({ lang }: { lang: Lang }) {
                 Nov {triageResult.scores.novelty} · Fre {triageResult.scores.freshness} · Rel {triageResult.scores.relevance} · Imp {triageResult.scores.impact}
               </div>
               <div className="pt-1">
-                <Link href={`/${lang}/queue`} className="font-semibold text-brand-600 dark:text-brand-400 hover:underline">
+                <Link href={`/${lang}/queue`} prefetch={false} className="font-semibold text-brand-600 dark:text-brand-400 hover:underline">
                   {isZh ? "已写入待确认队列，前往分诊工作台查看 →" : "Added to Pending Queue — Open Triage Workbench →"}
                 </Link>
               </div>

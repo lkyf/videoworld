@@ -78,7 +78,7 @@ export default function Header({ lang, searchCorpus }: HeaderProps) {
             </div>
           </Link>
 
-          <nav className="hidden lg:flex items-center gap-1" aria-label="Main Navigation">
+          <nav className="hidden lg:flex items-center gap-1 whitespace-nowrap" aria-label="Main Navigation">
             {navItems.map((item) => {
               const targetClean = item.href.replace(/\/$/, "");
               const active =
@@ -90,7 +90,7 @@ export default function Header({ lang, searchCorpus }: HeaderProps) {
                   key={item.id}
                   href={item.href}
                   prefetch={false}
-                  className={`rounded-lg px-3 py-1.5 text-sm font-medium transition-colors ${
+                  className={`whitespace-nowrap rounded-lg px-2.5 xl:px-3 py-1.5 text-[13.5px] xl:text-sm font-medium transition-colors ${
                     active
                       ? "bg-slate-900 text-white dark:bg-brand-400 dark:text-slate-950"
                       : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/[0.07] hover:text-slate-900 dark:hover:text-white"
