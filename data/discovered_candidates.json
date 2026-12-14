@@ -1,0 +1,1424 @@
+{
+  "discovered_at": "2026-12-14T03:08:18.119489+00:00",
+  "stats": {
+    "paper": 24,
+    "github": 22,
+    "hf": 25,
+    "blog": 13,
+    "x_channel": 8,
+    "total": 92
+  },
+  "candidates": [
+    {
+      "url": "https://arxiv.org/abs/2612.16999",
+      "source": "paper",
+      "topic": "camera-control",
+      "arxiv_id": "2612.16999",
+      "title": "Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision",
+      "description": "Video diffusion transformers (DiTs), trained on large-scale video data, have been shown to encode rich 3D spatial priors. We show that this latent understanding can be made explicit for novel view synthesis through two lightweight interventions: (1) parallel camera attention adapters that inject relative camera geometry directly into attention through camera-aware positional encoding. (2) a sparse correspondence loss",
+      "authors": [
+        "Ahmed Bourouis",
+        "Savas Ozkan",
+        "Alaa Eddine Mazouz",
+        "Andrea Maracani",
+        "Van-Tam Nguyen",
+        "Mete Ozay"
+      ],
+      "published_at": "2026-12-10T16:06:21Z",
+      "reason": "arXiv camera-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.16863",
+      "source": "paper",
+      "topic": "camera-control",
+      "arxiv_id": "2612.16863",
+      "title": "Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera",
+      "description": "Camera-controlled image-to-video generation must follow a target camera trajectory while the objects in the scene keep moving. The most accurate methods render the first frame along the trajectory with depth from an external estimator. This depth is not in the units of the trajectory, so its scale has to be estimated for every clip, and it renders moving objects as if they were static. We show that the estimator is n",
+      "authors": [
+        "Ahmed Bourouis",
+        "Savas Ozkan",
+        "Sinan Mutlu",
+        "Yi-Zhe Song",
+        "Mete Ozay"
+      ],
+      "published_at": "2026-12-10T14:50:12Z",
+      "reason": "arXiv camera-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.16551",
+      "source": "paper",
+      "topic": "camera-control",
+      "arxiv_id": "2612.16551",
+      "title": "RayCal: Calibrating Generic Ray Models for Any Camera from Video in the Wild",
+      "description": "We present RayCal, a target-free calibration framework that recovers any central camera's ray map from tens of video frames without restricting the camera motion. Instead of a parametric lens model, the ray map is a continuous pixel-to-ray mapping that accommodates arbitrary smooth, invertible distortion. RayCal jointly optimizes the ray map, camera poses, and 3D landmarks from pretrained dense correspondences. Such ",
+      "authors": [
+        "Mukai Yu",
+        "Xiang Fei",
+        "Anton Wietzke",
+        "Wenshan Wang",
+        "László A. Jeni",
+        "Sebastian Scherer"
+      ],
+      "published_at": "2026-12-10T11:13:26Z",
+      "reason": "arXiv camera-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.14551",
+      "source": "paper",
+      "topic": "camera-control",
+      "arxiv_id": "2612.14551",
+      "title": "Rig Attention: Training-Free Multi-Camera Video Generation",
+      "description": "Text-to-video diffusion models have no notion of a multi-camera rig: separate runs from one prompt yield unrelated scenes. Training-free methods trade cross-view consistency for per-view quality: panorama methods join the views at low per-view quality under one global condition, while overlap-editing methods align only the pixels that cameras share. Shared attention across cameras, the standard training-free alternat",
+      "authors": [
+        "Or Greenberg",
+        "Michael Green",
+        "Eran Kishon",
+        "Dan Levi",
+        "Dani Lischinski"
+      ],
+      "published_at": "2026-12-09T08:22:24Z",
+      "reason": "arXiv camera-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.14144",
+      "source": "paper",
+      "topic": "camera-control",
+      "arxiv_id": "2612.14144",
+      "title": "What Does a Frozen Encoder Cost? A Paired, In-Domain Test of Language Adaptation on Child Head-Camera Video",
+      "description": "Comparisons that place child-trained vision encoders far behind web-trained ones at word learning keep the encoder frozen. We measure what freezing costs. On BabyView head-camera video, we adapt a child-trained encoder with LoRA on the utterance-frame pairs that two VLM judges mark as referential, and compare it with a frozen control: the same pipeline with the encoder frozen, read out with the best of four frozen re",
+      "authors": [
+        "Yue Yu",
+        "Jingqi Liu",
+        "Yun Wang"
+      ],
+      "published_at": "2026-12-09T01:14:27Z",
+      "reason": "arXiv camera-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.10776",
+      "source": "paper",
+      "topic": "camera-control",
+      "arxiv_id": "2612.10776",
+      "title": "VidCADeau: Operation-Grounded Video-to-CAD Generation with Human-Derived Camera Motion",
+      "description": "Recovering editable parametric CAD models from video requires inferring not only object geometry but also the modeling operations supported by different viewpoints. We introduce VidCADeau, an operation-grounded framework that generates executable CadQuery programs from moving-camera observations. Our approach combines a pose-conditioned multiview encoder with causal operation-conditioned visual retrieval, enabling an",
+      "authors": [
+        "Husam Jubran",
+        "Jürg Alexander Schiffmann"
+      ],
+      "published_at": "2026-12-07T10:23:10Z",
+      "reason": "arXiv camera-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.09374",
+      "source": "paper",
+      "topic": "camera-control",
+      "arxiv_id": "2612.09374",
+      "title": "CamPrompt: Camera-Controlled Video-to-Video Generation from Text Prompt",
+      "description": "Controlling camera motion is essential for video generation, as it offers creators a powerful cinematic tool for shaping visual narratives. However, existing camera-controlled video generation models rely on complex and opaque control formats that are inaccessible to everyday users. In this work, we introduce CamPrompt, a video-to-video generation model that enables natural camera control through a single text prompt",
+      "authors": [
+        "Xinhao Liu",
+        "Kan Chen",
+        "Yuan Zhong",
+        "Pengchong Jin",
+        "Yan Xu",
+        "Zhuoyuan Chen"
+      ],
+      "published_at": "2026-12-06T04:06:39Z",
+      "reason": "arXiv camera-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08504",
+      "source": "paper",
+      "topic": "camera-control",
+      "arxiv_id": "2612.08504",
+      "title": "CODaC: Controlling Objects, Dynamics and Cameras in Video Generation",
+      "description": "We present CODaC, a framework for video generation and editing with explicit 3D control over camera motion and the motion trajectories of objects. From a single image, a camera trajectory, and sparse 3D strokes for multiple objects, our method generates videos following the specified camera and object motion. Beyond controlling existing objects, we extend 3D stroke-based control to reference-guided video object inser",
+      "authors": [
+        "Mukund Varma T",
+        "Alex Trevithick",
+        "Liyuan Zhu",
+        "Shalini De Mello",
+        "Ravi Ramamoorthi"
+      ],
+      "published_at": "2026-12-05T02:50:24Z",
+      "reason": "arXiv camera-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13017",
+      "source": "paper",
+      "topic": "trajectory-control",
+      "arxiv_id": "2612.13017",
+      "title": "Trajectory-Aware Precision Scheduling for FP4 Attention in Video Diffusion Transformers",
+      "description": "Under a fixed budget of higher-precision attention calls, which denoising steps should receive them? We introduce Trajectory-Aware Precision Scheduling (TAPS), a training-free method for FP4 attention in video diffusion transformers. An exact terminal-error decomposition and a state-conditioned propagation bound show that placements with the same immediate attention-error norm can leave different final latents: the r",
+      "authors": [
+        "Jingru Li",
+        "Zhi Chen"
+      ],
+      "published_at": "2026-12-08T11:53:41Z",
+      "reason": "arXiv trajectory-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.10325",
+      "source": "paper",
+      "topic": "trajectory-control",
+      "arxiv_id": "2612.10325",
+      "title": "Source Motion Forcing for Trajectory-Consistent Causal Video Generation",
+      "description": "Block-causal autoregressive (AR) video diffusion is widely adopted for streaming generation and world modeling because it pairs parallel teacher-forcing flow matching (FM) during training with key-value (KV) caching at inference. However, FM supervises denoising only at noisy future destinations, propagating gradients to clean historical object tokens solely through cross-chunk attention and leaving the source states",
+      "authors": [
+        "Kai Wu",
+        "Lesi Wei",
+        "Xinji Tan",
+        "Shuning Jia",
+        "Jiabo Zhan",
+        "Hao Yu"
+      ],
+      "published_at": "2026-12-07T04:39:05Z",
+      "reason": "arXiv trajectory-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.10066",
+      "source": "paper",
+      "topic": "trajectory-control",
+      "arxiv_id": "2612.10066",
+      "title": "MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation",
+      "description": "Controllable video generation methods typically specify motion through references aligned to the output video, coupling articulation to the placement, scale and viewpoint of the reference. This complicates reusing a performance for different characters or composing independently sourced motions in one scene. To address this, we present MoTIF, a multi-subject video generation framework that decouples identity, traject",
+      "authors": [
+        "Agneet Chatterjee",
+        "Chitta Baral",
+        "Yezhou Yang",
+        "Radomír Měch",
+        "Kevin Blackburn-Matzen",
+        "Matheus Gadelha"
+      ],
+      "published_at": "2026-12-06T22:31:19Z",
+      "reason": "arXiv trajectory-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07976",
+      "source": "paper",
+      "topic": "trajectory-control",
+      "arxiv_id": "2612.07976",
+      "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+      "description": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models. A",
+      "authors": [
+        "Alican Karaomer",
+        "Yordanka Velikova",
+        "Liming Kuang",
+        "Luca Collorone",
+        "Sarah Parisot",
+        "Mert Kiray"
+      ],
+      "published_at": "2026-12-04T18:59:07Z",
+      "reason": "arXiv trajectory-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06538",
+      "source": "paper",
+      "topic": "trajectory-control",
+      "arxiv_id": "2612.06538",
+      "title": "TrajPhysBench: Simulation-Grounded, Trajectory-Level Evaluation of Physical Realism in Video Generation",
+      "description": "Video generators render scenes that look real, but whether their motion obeys physics is hard to measure: human studies are slow and categorical, and multimodal-LLM critics miss most of the glitches viewers catch. TrajPhysBench authors every test case in a physics simulator first and renders it into a prompt afterwards, so that even a text-only request comes with the trajectory its objects should follow and the famil",
+      "authors": [
+        "Zerui Wang"
+      ],
+      "published_at": "2026-12-03T21:07:53Z",
+      "reason": "arXiv trajectory-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.05524",
+      "source": "paper",
+      "topic": "trajectory-control",
+      "arxiv_id": "2612.05524",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "description": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address th",
+      "authors": [
+        "Yuchao Gu",
+        "Guian Fang",
+        "Yiren Song",
+        "Junyi Wu",
+        "Lan Chen",
+        "Jingyu Xin"
+      ],
+      "published_at": "2026-12-03T11:44:42Z",
+      "reason": "arXiv trajectory-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.40662",
+      "source": "paper",
+      "topic": "trajectory-control",
+      "arxiv_id": "2611.40662",
+      "title": "CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video",
+      "description": "Reconstructing how two hands and a manipulated object move together in 3D is central to understanding hand-object interaction (HOI) and to transferring human manipulation to robots. For robots learning from human videos, the object trajectory is particularly important. While hand estimators already perform well, the object is often occluded by the hands and remains hard to track. Single-frame methods lose consistency",
+      "authors": [
+        "Sangjun Noh",
+        "Jongwon Kim",
+        "Dongwoo Nam",
+        "Donghyun Hwang",
+        "Kyoobin Lee"
+      ],
+      "published_at": "2026-11-30T08:24:34Z",
+      "reason": "arXiv trajectory-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.40621",
+      "source": "paper",
+      "topic": "trajectory-control",
+      "arxiv_id": "2611.40621",
+      "title": "ActTrail: Action-Faithful Video World Modeling with Predicted Point Trajectories",
+      "description": "Video world models enable robots to anticipate action consequences, yet visually realistic predictions can still depict motion that differs from actual execution. We introduce ActTrail, which predicts cumulative 2D displacements for a dense set of initial-frame points from an initial RGB image and an action sequence. This translates low-dimensional robot controls into explicit multi-step motion guidance for video gen",
+      "authors": [
+        "Ao Tian",
+        "Yibo Qiu",
+        "Shu'ang Sun",
+        "Mingzhai Sun"
+      ],
+      "published_at": "2026-11-30T07:50:00Z",
+      "reason": "arXiv trajectory-control 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.16660",
+      "source": "paper",
+      "topic": "playable-interactive",
+      "arxiv_id": "2612.16660",
+      "title": "Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance",
+      "description": "Recent advances in Image-to-Video (I2V) models have expanded their applicability beyond general video generation, including agent-object interactions directly from a single image. Using learned motion priors, these models can infer how an embodied agent approaches and manipulates a target object without predefined trajectories. However, general I2V models struggle to identify a specific target instance from text alon",
+      "authors": [
+        "Jaehyun Lee",
+        "Nojun Kwak"
+      ],
+      "published_at": "2026-12-10T12:36:09Z",
+      "reason": "arXiv playable-interactive 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15490",
+      "source": "paper",
+      "topic": "playable-interactive",
+      "arxiv_id": "2612.15490",
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "description": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decou",
+      "authors": [
+        "Xuyi Yang",
+        "Xiaohan Wang",
+        "Wenhao Zhang",
+        "Chenlong Wang",
+        "Ziyu Xu",
+        "Hohin Kwan"
+      ],
+      "published_at": "2026-12-09T18:59:31Z",
+      "reason": "arXiv playable-interactive 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15059",
+      "source": "paper",
+      "topic": "playable-interactive",
+      "arxiv_id": "2612.15059",
+      "title": "Reference Forcing: Multi-Round Interactive Streaming Video Generation with Visual References",
+      "description": "Visual references provide a natural medium for interactive video generation: a user specifies an object's identity through a reference image, and its subsequent behavior through text. However, integrating these inputs into streaming generation raises two challenges. First, recent history carries the old object's appearance and motion, which can conflict with the new reference and requested motion. Second, across repe",
+      "authors": [
+        "Minghao Yang",
+        "Zechen Bai",
+        "Hao Jiang",
+        "Guorui Song",
+        "Kangjie Chen",
+        "Dake Zhong"
+      ],
+      "published_at": "2026-12-09T14:26:38Z",
+      "reason": "arXiv playable-interactive 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13700",
+      "source": "paper",
+      "topic": "playable-interactive",
+      "arxiv_id": "2612.13700",
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "description": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a ",
+      "authors": [
+        "Mengting Chen",
+        "Zuan Gao",
+        "Taihang Hu",
+        "Yefeng Shen",
+        "Xingjian Wang",
+        "Zhao Wang"
+      ],
+      "published_at": "2026-12-08T18:59:55Z",
+      "reason": "arXiv playable-interactive 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11333",
+      "source": "paper",
+      "topic": "playable-interactive",
+      "arxiv_id": "2612.11333",
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "description": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streaming video interaction has noticeably stagnated. We attribute this discrepancy to two major gaps. First, the temporal scope required by a streaming query frequently misaligns with the global context assumed in offline sett",
+      "authors": [
+        "Hongbo Liu",
+        "Peixian Chen",
+        "Kai Zou",
+        "Dian Zheng",
+        "Xiaozhe Li",
+        "Zican Hu"
+      ],
+      "published_at": "2026-12-07T15:45:40Z",
+      "reason": "arXiv playable-interactive 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11192",
+      "source": "paper",
+      "topic": "playable-interactive",
+      "arxiv_id": "2612.11192",
+      "title": "PhyRef: Referring to Interactive Objects Following Specific Physics Laws in Videos",
+      "description": "Referring video object segmentation (RVOS) aims to segment objects in videos based on a referring expression. Although recent benchmarks cover referring cues ranging from appearance and motion to state changes, interaction roles, and temporal order, they pay limited attention to identify or refer objects in videos complying with specific physical effects. To address this gap, we introduce PhyRef, an RVOS benchmark re",
+      "authors": [
+        "Zhimo Li",
+        "Zongjian Wu",
+        "Lei Zhang"
+      ],
+      "published_at": "2026-12-07T14:31:10Z",
+      "reason": "arXiv playable-interactive 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11071",
+      "source": "paper",
+      "topic": "playable-interactive",
+      "arxiv_id": "2612.11071",
+      "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+      "description": "Long-form audiovisual video production requires both narrative planning and fine-grained visual-acoustic synthesis, which neither standalone language models nor diffusion transformers achieve alone. We introduce LynnReal-Omni 2.0, an agentic multimodal video framework for native 1080p film production and world interaction. For planning, Omni-Agent adapts a community post-trained Qwen3.8-27B checkpoint via SFT and RLO",
+      "authors": [
+        "Xiaofeng Mao",
+        "Peijia Lin",
+        "Shaohao Rui",
+        "Yibo Zhang",
+        "Ruiyu Yan",
+        "Weijie Ma"
+      ],
+      "published_at": "2026-12-07T13:38:56Z",
+      "reason": "arXiv playable-interactive 最新论文"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08518",
+      "source": "paper",
+      "topic": "playable-interactive",
+      "arxiv_id": "2612.08518",
+      "title": "EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation",
+      "description": "Agentic video generation systems can organize extended narratives, but sustaining a continuous long take requires their decisions to remain grounded in a shared, evolving world. The camera must traverse compatible spaces, revisits must preserve interaction outcomes, and historical images must be assessed for both spatial relevance and state validity. We introduce EverWorld, a hierarchical agentic system for continuou",
+      "authors": [
+        "Zongli Ye",
+        "Youyu Chen",
+        "Mingyuan Zhang",
+        "Dave Zhenyu Chen",
+        "Xiangyu Yue"
+      ],
+      "published_at": "2026-12-05T03:24:19Z",
+      "reason": "arXiv playable-interactive 最新论文"
+    },
+    {
+      "url": "https://github.com/gulucaptain/CameraNoise",
+      "source": "github",
+      "topic": "Camera Control",
+      "title": "gulucaptain/CameraNoise",
+      "description": "[ICML'26] CameraNoise helps control the faithful camera movement 🎞️ in the video diffusion.",
+      "stars": 221,
+      "forks": 24,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-08-09T09:14:23Z",
+      "reason": "GitHub Camera Control (221 stars)"
+    },
+    {
+      "url": "https://github.com/Kaihua-Chen/wanar_fixar",
+      "source": "github",
+      "topic": "Camera Control",
+      "title": "Kaihua-Chen/wanar_fixar",
+      "description": "Project page for Hierarchical Diffusion for Camera-controlled Autoregressive Video Generation (WanAR + FixAR)",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "topics": [],
+      "published_at": "2026-11-04T11:36:30Z",
+      "reason": "GitHub Camera Control (0 stars)"
+    },
+    {
+      "url": "https://github.com/alibaba/Tora",
+      "source": "github",
+      "topic": "Motion Trajectory",
+      "title": "alibaba/Tora",
+      "description": "[CVPR'25]Tora: Trajectory-oriented Diffusion Transformer for Video Generation",
+      "stars": 1247,
+      "forks": 62,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-07-27T02:22:01Z",
+      "reason": "GitHub Motion Trajectory (1247 stars)"
+    },
+    {
+      "url": "https://github.com/UCSB-AI/Mojito",
+      "source": "github",
+      "topic": "Motion Trajectory",
+      "title": "UCSB-AI/Mojito",
+      "description": "Official repo for the paper \"Mojito: Motion Trajectory and Intensity Control for Video Generation\"\"",
+      "stars": 62,
+      "forks": 1,
+      "language": "Python",
+      "topics": [
+        "controllable-generation",
+        "diffusion-models",
+        "motion-control",
+        "text-to-video-generation",
+        "video-generation"
+      ],
+      "published_at": "2026-05-12T08:00:55Z",
+      "reason": "GitHub Motion Trajectory (62 stars)"
+    },
+    {
+      "url": "https://github.com/Reagan1311/Mask2IV",
+      "source": "github",
+      "topic": "Motion Trajectory",
+      "title": "Reagan1311/Mask2IV",
+      "description": "Mask2IV: Interaction-Centric Video Generation via Mask Trajectories (AAAI 2026)",
+      "stars": 19,
+      "forks": 1,
+      "language": "Python",
+      "topics": [
+        "diffusion-models",
+        "human-object-interaction",
+        "robotic-manipulation",
+        "video-generation"
+      ],
+      "published_at": "2026-06-08T08:34:01Z",
+      "reason": "GitHub Motion Trajectory (19 stars)"
+    },
+    {
+      "url": "https://github.com/zewei-Zhang/TrajLoom",
+      "source": "github",
+      "topic": "Motion Trajectory",
+      "title": "zewei-Zhang/TrajLoom",
+      "description": "Official implementation of TrajLoom: Dense Future Trajectory Generation from Videos",
+      "stars": 13,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-05-27T22:53:19Z",
+      "reason": "GitHub Motion Trajectory (13 stars)"
+    },
+    {
+      "url": "https://github.com/mbkizil/Generate-Camera-Trajectory",
+      "source": "github",
+      "topic": "Motion Trajectory",
+      "title": "mbkizil/Generate-Camera-Trajectory",
+      "description": "A toolkit for controllable camera trajectory generation, visualization, and large-scale randomized sampling for video generation, robotics, and 3D vision.",
+      "stars": 6,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [
+        "camera",
+        "camera-control",
+        "camera-motion",
+        "camera-pose",
+        "camera-trajectory",
+        "cinematic-camera",
+        "trajectory-generation",
+        "video-generation"
+      ],
+      "published_at": "2026-09-08T15:36:58Z",
+      "reason": "GitHub Motion Trajectory (6 stars)"
+    },
+    {
+      "url": "https://github.com/zhuangsh0713/CausalMotion",
+      "source": "github",
+      "topic": "Motion Trajectory",
+      "title": "zhuangsh0713/CausalMotion",
+      "description": "CausalMotion: Structured Physical Reasoning as Keyframe and Trajectory Guidance for Training-Free Video Generation",
+      "stars": 4,
+      "forks": 1,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-09-24T06:52:24Z",
+      "reason": "GitHub Motion Trajectory (4 stars)"
+    },
+    {
+      "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
+      "source": "github",
+      "topic": "Interactive World Model",
+      "title": "Tencent-Hunyuan/HY-WorldPlay",
+      "description": "HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency",
+      "stars": 1648,
+      "forks": 148,
+      "language": "Python",
+      "topics": [
+        "3d",
+        "hunyuan",
+        "hunyuan-world",
+        "hunyuan3d",
+        "image-to-3d",
+        "world-model",
+        "world-models"
+      ],
+      "published_at": "2026-11-25T05:55:53Z",
+      "reason": "GitHub Interactive World Model (1648 stars)"
+    },
+    {
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager",
+      "source": "github",
+      "topic": "Interactive World Model",
+      "title": "Tencent-Hunyuan/HunyuanWorld-Voyager",
+      "description": "Voyager is an interactive RGBD video generation model conditioned on camera input, and supports real-time 3D reconstruction.",
+      "stars": 1618,
+      "forks": 169,
+      "language": "Python",
+      "topics": [
+        "3d",
+        "3d-generation",
+        "aigc",
+        "hunyuan3d",
+        "image-to-3d",
+        "image-to-video",
+        "scene-generation",
+        "world-model",
+        "world-models"
+      ],
+      "published_at": "2026-11-25T06:01:05Z",
+      "reason": "GitHub Interactive World Model (1618 stars)"
+    },
+    {
+      "url": "https://github.com/AlayaLab/Evoke",
+      "source": "github",
+      "topic": "Interactive World Model",
+      "title": "AlayaLab/Evoke",
+      "description": "  Official implementation of EVOKE: Endless Interactive World with Bounded State and Long-Horizon Supervision. A three-step, CFG-free interactive world model. SOTA   on WBench.",
+      "stars": 1033,
+      "forks": 12,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-11-10T12:32:29Z",
+      "reason": "GitHub Interactive World Model (1033 stars)"
+    },
+    {
+      "url": "https://github.com/shengshu-ai/minWM",
+      "source": "github",
+      "topic": "Interactive World Model",
+      "title": "shengshu-ai/minWM",
+      "description": "A Minimal and Elegant Framework & Tutorial for Real-Time Interactive World Models",
+      "stars": 882,
+      "forks": 37,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-09-10T09:07:09Z",
+      "reason": "GitHub Interactive World Model (882 stars)"
+    },
+    {
+      "url": "https://github.com/xr843/insect-world",
+      "source": "github",
+      "topic": "Interactive World Model",
+      "title": "xr843/insect-world",
+      "description": "Interactive 3D insect field guide: 63 species across 14 orders, every body procedurally generated in the browser with TypeScript + Three.js — no model or texture files in the repo. Eight species step through a full life cycle; the hoverers beat their wings.",
+      "stars": 817,
+      "forks": 76,
+      "language": "TypeScript",
+      "topics": [
+        "3d",
+        "animation",
+        "education",
+        "entomology",
+        "field-guide",
+        "insects",
+        "life-cycle",
+        "metamorphosis",
+        "procedural-generation",
+        "react-three-fiber",
+        "threejs",
+        "typescript",
+        "webgl"
+      ],
+      "published_at": "2026-10-17T08:39:58Z",
+      "reason": "GitHub Interactive World Model (817 stars)"
+    },
+    {
+      "url": "https://github.com/AlayaLab/AlayaWorld",
+      "source": "github",
+      "topic": "Interactive World Model",
+      "title": "AlayaLab/AlayaWorld",
+      "description": "Full-stack open-source interactive long-horizon world model.",
+      "stars": 815,
+      "forks": 42,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-10-28T10:21:11Z",
+      "reason": "GitHub Interactive World Model (815 stars)"
+    },
+    {
+      "url": "https://github.com/nvidia-cosmos/cosmos-predict2.5",
+      "source": "github",
+      "topic": "World Simulator",
+      "title": "nvidia-cosmos/cosmos-predict2.5",
+      "description": "Cosmos-Predict2.5, the latest version of the Cosmos World Foundation Models (WFMs) family, specialized for simulating and predicting the future state of the world in the form of video.",
+      "stars": 1410,
+      "forks": 202,
+      "language": "Python",
+      "topics": [
+        "foundational-models",
+        "video-generation",
+        "world-models"
+      ],
+      "published_at": "2026-12-10T15:43:00Z",
+      "reason": "GitHub World Simulator (1410 stars)"
+    },
+    {
+      "url": "https://github.com/quangminhdinh/CosmosAlign",
+      "source": "github",
+      "topic": "World Simulator",
+      "title": "quangminhdinh/CosmosAlign",
+      "description": "[ECCVW 2026] CosmosAlign: Adapting a World Foundation Model for Generative Traffic Video Forecasting. Official code for the 1st place solution of the AI City Challenge 2026 Track 5.",
+      "stars": 7,
+      "forks": 1,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-08-24T00:27:52Z",
+      "reason": "GitHub World Simulator (7 stars)"
+    },
+    {
+      "url": "https://github.com/WANGAndyYucheng/Awesome-Video-to-World-Action-Models",
+      "source": "github",
+      "topic": "World Simulator",
+      "title": "WANGAndyYucheng/Awesome-Video-to-World-Action-Models",
+      "description": "Curated papers on turning video foundation models into world models and world action models (WAMs).",
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-11-19T08:49:40Z",
+      "reason": "GitHub World Simulator (1 stars)"
+    },
+    {
+      "url": "https://github.com/SureshPadavala98/longcat-video_opensource",
+      "source": "github",
+      "topic": "World Simulator",
+      "title": "SureshPadavala98/longcat-video_opensource",
+      "description": "We introduce LongCat-Video, a foundational video generation model with 13.6B parameters, delivering strong performance across Text-to-Video, Image-to-Video, and Video-Continuation generation tasks. It particularly excels in efficient and high-quality long video generation, representing our first step toward world model",
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-06-16T06:08:30Z",
+      "reason": "GitHub World Simulator (1 stars)"
+    },
+    {
+      "url": "https://github.com/Amitav-Krishna/open_videowm",
+      "source": "github",
+      "topic": "World Simulator",
+      "title": "Amitav-Krishna/open_videowm",
+      "description": "A fully open (pre-training, post-training, data, and weights) foundation video world model",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-07-09T20:29:51Z",
+      "reason": "GitHub World Simulator (0 stars)"
+    },
+    {
+      "url": "https://github.com/tanRathore/Open-World-4D-Scene-Understanding",
+      "source": "github",
+      "topic": "World Simulator",
+      "title": "tanRathore/Open-World-4D-Scene-Understanding",
+      "description": "Research prototype turning noisy foundation-model video predictions into stable 4D scene representations via canonicalization, temporal stabilization, and 3D lifting.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-09-03T00:41:24Z",
+      "reason": "GitHub World Simulator (0 stars)"
+    },
+    {
+      "url": "https://github.com/MICV-yonsei/QWERTY",
+      "source": "github",
+      "topic": "Video DiT",
+      "title": "MICV-yonsei/QWERTY",
+      "description": "[ECCV 2026] Official PyTorch Code for QWERTY: Training-Free Motion Control via Query-Warped Video Diffusion Transformers (coming soon!)",
+      "stars": 2,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-06-30T11:56:33Z",
+      "reason": "GitHub Video DiT (2 stars)"
+    },
+    {
+      "url": "https://github.com/maleeka-raddygala/action-ltx-driving-world-model",
+      "source": "github",
+      "topic": "Video DiT",
+      "title": "maleeka-raddygala/action-ltx-driving-world-model",
+      "description": "Action-conditioned driving video generation with a pretrained video diffusion transformer and low-frequency ego-action control.",
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "published_at": "2026-10-02T18:29:21Z",
+      "reason": "GitHub Video DiT (1 stars)"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/Cosmos-Predict2.5-2B",
+      "source": "hf",
+      "topic": "Cosmos-Predict",
+      "title": "nvidia/Cosmos-Predict2.5-2B",
+      "description": "Pipeline: video-generation | Downloads: 10,793",
+      "likes": 229,
+      "downloads": 10793,
+      "tags": [
+        "cosmos",
+        "nvidia",
+        "diffusers",
+        "text2video",
+        "image2video",
+        "video2video",
+        "arxiv:2511.00062",
+        "license:other"
+      ],
+      "published_at": "2025-07-23T04:00:09.000Z",
+      "reason": "HuggingFace 模型 (229 likes)"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/Cosmos-Predict2-2B-Video2World",
+      "source": "hf",
+      "topic": "Cosmos-Predict",
+      "title": "nvidia/Cosmos-Predict2-2B-Video2World",
+      "description": "Pipeline: image-to-video | Downloads: 23,417",
+      "likes": 127,
+      "downloads": 23417,
+      "tags": [
+        "cosmos",
+        "diffusers",
+        "safetensors",
+        "nvidia",
+        "image-to-video",
+        "license:other",
+        "region:us"
+      ],
+      "published_at": "2025-04-25T22:17:22.000Z",
+      "reason": "HuggingFace 模型 (127 likes)"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/Cosmos-Predict2-2B-Text2Image",
+      "source": "hf",
+      "topic": "Cosmos-Predict",
+      "title": "nvidia/Cosmos-Predict2-2B-Text2Image",
+      "description": "Pipeline: text-to-image | Downloads: 233",
+      "likes": 104,
+      "downloads": 233,
+      "tags": [
+        "cosmos",
+        "diffusers",
+        "safetensors",
+        "nvidia",
+        "text-to-image",
+        "license:other",
+        "region:us"
+      ],
+      "published_at": "2025-04-22T17:31:58.000Z",
+      "reason": "HuggingFace 模型 (104 likes)"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/Cosmos-Predict2-14B-Text2Image",
+      "source": "hf",
+      "topic": "Cosmos-Predict",
+      "title": "nvidia/Cosmos-Predict2-14B-Text2Image",
+      "description": "Pipeline: text-to-image | Downloads: 57",
+      "likes": 50,
+      "downloads": 57,
+      "tags": [
+        "cosmos",
+        "diffusers",
+        "safetensors",
+        "nvidia",
+        "text-to-image",
+        "license:other",
+        "region:us"
+      ],
+      "published_at": "2025-04-22T17:32:18.000Z",
+      "reason": "HuggingFace 模型 (50 likes)"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/Cosmos-Predict2.5-14B",
+      "source": "hf",
+      "topic": "Cosmos-Predict",
+      "title": "nvidia/Cosmos-Predict2.5-14B",
+      "description": "Pipeline: video-generation | Downloads: 2,781",
+      "likes": 34,
+      "downloads": 2781,
+      "tags": [
+        "cosmos",
+        "nvidia",
+        "diffusers",
+        "text2video",
+        "image2video",
+        "video2video",
+        "arxiv:2511.00062",
+        "license:other"
+      ],
+      "published_at": "2025-09-05T22:27:05.000Z",
+      "reason": "HuggingFace 模型 (34 likes)"
+    },
+    {
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-14B",
+      "source": "hf",
+      "topic": "Wan2.1",
+      "title": "Wan-AI/Wan2.1-T2V-14B",
+      "description": "Pipeline: text-to-video | Downloads: 165,596",
+      "likes": 1606,
+      "downloads": 165596,
+      "tags": [
+        "diffusers",
+        "safetensors",
+        "t2v",
+        "video generation",
+        "text-to-video",
+        "en",
+        "zh",
+        "license:apache-2.0"
+      ],
+      "published_at": "2025-02-25T07:26:34.000Z",
+      "reason": "HuggingFace 模型 (1606 likes)"
+    },
+    {
+      "url": "https://huggingface.co/Comfy-Org/Wan-2.1",
+      "source": "hf",
+      "topic": "Wan2.1",
+      "title": "Comfy-Org/Wan-2.1",
+      "description": "Pipeline: video-generation | Downloads: 6,346,437",
+      "likes": 1056,
+      "downloads": 6346437,
+      "tags": [
+        "diffusion-single-file",
+        "comfyui",
+        "base_model:MAGREF-Video/MAGREF",
+        "base_model:finetune:MAGREF-Video/MAGREF",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "published_at": "2025-02-25T21:27:12.000Z",
+      "reason": "HuggingFace 模型 (1056 likes)"
+    },
+    {
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B",
+      "source": "hf",
+      "topic": "Wan2.1",
+      "title": "Wan-AI/Wan2.1-T2V-1.3B",
+      "description": "Pipeline: text-to-video | Downloads: 99,613",
+      "likes": 713,
+      "downloads": 99613,
+      "tags": [
+        "diffusers",
+        "safetensors",
+        "t2v",
+        "video",
+        "video-generation",
+        "text-to-video",
+        "en",
+        "zh"
+      ],
+      "published_at": "2025-02-25T11:13:48.000Z",
+      "reason": "HuggingFace 模型 (713 likes)"
+    },
+    {
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P",
+      "source": "hf",
+      "topic": "Wan2.1",
+      "title": "Wan-AI/Wan2.1-I2V-14B-720P",
+      "description": "Pipeline: image-to-video | Downloads: 36,383",
+      "likes": 620,
+      "downloads": 36383,
+      "tags": [
+        "diffusers",
+        "safetensors",
+        "i2v",
+        "video",
+        "video genration",
+        "image-to-video",
+        "en",
+        "zh"
+      ],
+      "published_at": "2025-02-25T07:57:27.000Z",
+      "reason": "HuggingFace 模型 (620 likes)"
+    },
+    {
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-VACE-14B",
+      "source": "hf",
+      "topic": "Wan2.1",
+      "title": "Wan-AI/Wan2.1-VACE-14B",
+      "description": "Pipeline: image-to-video | Downloads: 137,323",
+      "likes": 523,
+      "downloads": 137323,
+      "tags": [
+        "diffusers",
+        "safetensors",
+        "vace",
+        "video generation",
+        "video-to-video editing",
+        "refernce-to-video",
+        "image-to-video",
+        "en"
+      ],
+      "published_at": "2025-05-13T07:40:37.000Z",
+      "reason": "HuggingFace 模型 (523 likes)"
+    },
+    {
+      "url": "https://huggingface.co/zai-org/CogVideoX-5b",
+      "source": "hf",
+      "topic": "CogVideoX",
+      "title": "zai-org/CogVideoX-5b",
+      "description": "Pipeline: text-to-video | Downloads: 7,432",
+      "likes": 709,
+      "downloads": 7432,
+      "tags": [
+        "diffusers",
+        "safetensors",
+        "cogvideox",
+        "video-generation",
+        "thudm",
+        "text-to-video",
+        "en",
+        "arxiv:2408.06072"
+      ],
+      "published_at": "2024-08-17T11:42:28.000Z",
+      "reason": "HuggingFace 模型 (709 likes)"
+    },
+    {
+      "url": "https://huggingface.co/zai-org/CogVideoX-2b",
+      "source": "hf",
+      "topic": "CogVideoX",
+      "title": "zai-org/CogVideoX-2b",
+      "description": "Pipeline: text-to-video | Downloads: 12,324",
+      "likes": 387,
+      "downloads": 12324,
+      "tags": [
+        "diffusers",
+        "safetensors",
+        "cogvideox",
+        "video-generation",
+        "thudm",
+        "text-to-video",
+        "en",
+        "arxiv:2408.06072"
+      ],
+      "published_at": "2024-08-05T14:13:31.000Z",
+      "reason": "HuggingFace 模型 (387 likes)"
+    },
+    {
+      "url": "https://huggingface.co/zai-org/CogVideoX-5b-I2V",
+      "source": "hf",
+      "topic": "CogVideoX",
+      "title": "zai-org/CogVideoX-5b-I2V",
+      "description": "Pipeline: image-to-video | Downloads: 6,744",
+      "likes": 329,
+      "downloads": 6744,
+      "tags": [
+        "diffusers",
+        "safetensors",
+        "cogvideox",
+        "video-generation",
+        "thudm",
+        "image-to-video",
+        "en",
+        "arxiv:2408.06072"
+      ],
+      "published_at": "2024-09-16T02:57:53.000Z",
+      "reason": "HuggingFace 模型 (329 likes)"
+    },
+    {
+      "url": "https://huggingface.co/zai-org/CogVideoX1.5-5B-SAT",
+      "source": "hf",
+      "topic": "CogVideoX",
+      "title": "zai-org/CogVideoX1.5-5B-SAT",
+      "description": "Pipeline: image-to-video | Downloads: 0",
+      "likes": 157,
+      "downloads": 0,
+      "tags": [
+        "safetensors",
+        "image-to-video",
+        "en",
+        "arxiv:2408.06072",
+        "base_model:zai-org/CogVideoX-5b",
+        "base_model:finetune:zai-org/CogVideoX-5b",
+        "license:other",
+        "region:us"
+      ],
+      "published_at": "2024-11-04T06:42:30.000Z",
+      "reason": "HuggingFace 模型 (157 likes)"
+    },
+    {
+      "url": "https://huggingface.co/zai-org/CogVideoX1.5-5B-I2V",
+      "source": "hf",
+      "topic": "CogVideoX",
+      "title": "zai-org/CogVideoX1.5-5B-I2V",
+      "description": "Pipeline: image-to-video | Downloads: 696",
+      "likes": 128,
+      "downloads": 696,
+      "tags": [
+        "diffusers",
+        "safetensors",
+        "video-generation",
+        "thudm",
+        "image-to-video",
+        "en",
+        "arxiv:2408.06072",
+        "license:other"
+      ],
+      "published_at": "2024-11-02T13:20:01.000Z",
+      "reason": "HuggingFace 模型 (128 likes)"
+    },
+    {
+      "url": "https://huggingface.co/Kosinkadink/CameraCtrl",
+      "source": "hf",
+      "topic": "CameraCtrl",
+      "title": "Kosinkadink/CameraCtrl",
+      "description": "Pipeline: video-generation | Downloads: 99",
+      "likes": 11,
+      "downloads": 99,
+      "tags": [
+        "diffusion-single-file",
+        "comfyui",
+        "license:mit",
+        "region:us"
+      ],
+      "published_at": "2024-04-19T18:33:17.000Z",
+      "reason": "HuggingFace 模型 (11 likes)"
+    },
+    {
+      "url": "https://huggingface.co/hehao13/CameraCtrl",
+      "source": "hf",
+      "topic": "CameraCtrl",
+      "title": "hehao13/CameraCtrl",
+      "description": "Pipeline: video-generation | Downloads: 0",
+      "likes": 7,
+      "downloads": 0,
+      "tags": [
+        "license:mit",
+        "region:us"
+      ],
+      "published_at": "2024-04-02T08:10:10.000Z",
+      "reason": "HuggingFace 模型 (7 likes)"
+    },
+    {
+      "url": "https://huggingface.co/hehao13/CameraCtrl_SVD_ckpts",
+      "source": "hf",
+      "topic": "CameraCtrl",
+      "title": "hehao13/CameraCtrl_SVD_ckpts",
+      "description": "Pipeline: video-generation | Downloads: 0",
+      "likes": 2,
+      "downloads": 0,
+      "tags": [
+        "region:us"
+      ],
+      "published_at": "2024-05-24T03:18:55.000Z",
+      "reason": "HuggingFace 模型 (2 likes)"
+    },
+    {
+      "url": "https://huggingface.co/Drexubery/ViewCrafter_25",
+      "source": "hf",
+      "topic": "ViewCrafter",
+      "title": "Drexubery/ViewCrafter_25",
+      "description": "Pipeline: video-generation | Downloads: 0",
+      "likes": 8,
+      "downloads": 0,
+      "tags": [
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "published_at": "2024-08-29T06:19:47.000Z",
+      "reason": "HuggingFace 模型 (8 likes)"
+    },
+    {
+      "url": "https://huggingface.co/Drexubery/ViewCrafter_16",
+      "source": "hf",
+      "topic": "ViewCrafter",
+      "title": "Drexubery/ViewCrafter_16",
+      "description": "Pipeline: video-generation | Downloads: 0",
+      "likes": 2,
+      "downloads": 0,
+      "tags": [
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "published_at": "2024-08-29T06:20:33.000Z",
+      "reason": "HuggingFace 模型 (2 likes)"
+    },
+    {
+      "url": "https://huggingface.co/Drexubery/ViewCrafter_25_sparse",
+      "source": "hf",
+      "topic": "ViewCrafter",
+      "title": "Drexubery/ViewCrafter_25_sparse",
+      "description": "Pipeline: video-generation | Downloads: 0",
+      "likes": 2,
+      "downloads": 0,
+      "tags": [
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "published_at": "2024-10-15T10:37:56.000Z",
+      "reason": "HuggingFace 模型 (2 likes)"
+    },
+    {
+      "url": "https://huggingface.co/Drexubery/ViewCrafter_25_512",
+      "source": "hf",
+      "topic": "ViewCrafter",
+      "title": "Drexubery/ViewCrafter_25_512",
+      "description": "Pipeline: video-generation | Downloads: 0",
+      "likes": 1,
+      "downloads": 0,
+      "tags": [
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "published_at": "2024-09-12T12:47:57.000Z",
+      "reason": "HuggingFace 模型 (1 likes)"
+    },
+    {
+      "url": "https://huggingface.co/camenduru/ViewCrafter_25",
+      "source": "hf",
+      "topic": "ViewCrafter",
+      "title": "camenduru/ViewCrafter_25",
+      "description": "Pipeline: video-generation | Downloads: 0",
+      "likes": 0,
+      "downloads": 0,
+      "tags": [
+        "region:us"
+      ],
+      "published_at": "2024-09-05T14:57:04.000Z",
+      "reason": "HuggingFace 模型 (0 likes)"
+    },
+    {
+      "url": "https://huggingface.co/Mayank022/Transformer-Vision-From-Image-Video-to-World-Models-and-Robotics-Book",
+      "source": "hf",
+      "topic": "world model video",
+      "title": "Mayank022/Transformer-Vision-From-Image-Video-to-World-Models-and-Robotics-Book",
+      "description": "Pipeline: video-generation | Downloads: 0",
+      "likes": 2,
+      "downloads": 0,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "book",
+        "computer-vision",
+        "pytorch",
+        "reproducibility",
+        "en",
+        "endpoints_compatible"
+      ],
+      "published_at": "2026-08-16T13:47:25.000Z",
+      "reason": "HuggingFace 模型 (2 likes)"
+    },
+    {
+      "url": "https://huggingface.co/yixuanh/kinder-video-world-model-checkpoints",
+      "source": "hf",
+      "topic": "world model video",
+      "title": "yixuanh/kinder-video-world-model-checkpoints",
+      "description": "Pipeline: video-generation | Downloads: 9",
+      "likes": 0,
+      "downloads": 9,
+      "tags": [
+        "region:us"
+      ],
+      "published_at": "2026-05-06T21:11:51.000Z",
+      "reason": "HuggingFace 模型 (0 likes)"
+    },
+    {
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "source": "blog",
+      "topic": "HuggingFace Blog",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "description": "",
+      "feed_name": "HuggingFace Blog",
+      "published_at": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "reason": "官方技术博客 RSS: HuggingFace Blog"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+      "source": "blog",
+      "topic": "NVIDIA Developer Blog",
+      "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+      "description": "Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...",
+      "feed_name": "NVIDIA Developer Blog",
+      "published_at": "2026-12-08T17:00:00Z",
+      "reason": "官方技术博客 RSS: NVIDIA Developer Blog"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+      "source": "blog",
+      "topic": "NVIDIA Developer Blog",
+      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "description": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...",
+      "feed_name": "NVIDIA Developer Blog",
+      "published_at": "2026-12-03T17:56:44Z",
+      "reason": "官方技术博客 RSS: NVIDIA Developer Blog"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "source": "blog",
+      "topic": "NVIDIA Developer Blog",
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "description": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey &amp; Company. As space-based applications and services expand,...",
+      "feed_name": "NVIDIA Developer Blog",
+      "published_at": "2026-12-01T19:40:00Z",
+      "reason": "官方技术博客 RSS: NVIDIA Developer Blog"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
+      "source": "blog",
+      "topic": "NVIDIA Developer Blog",
+      "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+      "description": "Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and...",
+      "feed_name": "NVIDIA Developer Blog",
+      "published_at": "2026-11-25T19:30:00Z",
+      "reason": "官方技术博客 RSS: NVIDIA Developer Blog"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
+      "source": "blog",
+      "topic": "NVIDIA Developer Blog",
+      "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+      "description": "Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory. NVIDIA Cosmos 3 Nano is a world...",
+      "feed_name": "NVIDIA Developer Blog",
+      "published_at": "2026-11-24T18:44:05Z",
+      "reason": "官方技术博客 RSS: NVIDIA Developer Blog"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0/",
+      "source": "blog",
+      "topic": "NVIDIA Developer Blog",
+      "title": "Accelerating Direct Sparse Solvers for Computational Engineering with NVIDIA cuDSS 1.0",
+      "description": "Sparse linear systems are at the core of nearly every engineering and scientific simulation, from structural mechanics and computational fluid dynamics to...",
+      "feed_name": "NVIDIA Developer Blog",
+      "published_at": "2026-11-23T19:59:40Z",
+      "reason": "官方技术博客 RSS: NVIDIA Developer Blog"
+    },
+    {
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "blog",
+      "topic": "Google DeepMind Blog",
+      "title": "Accurate, robust transcription for real-world audio",
+      "description": "",
+      "feed_name": "Google DeepMind Blog",
+      "published_at": "Thu, 10 Dec 2026 17:06:40 +0000",
+      "reason": "官方技术博客 RSS: Google DeepMind Blog"
+    },
+    {
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "blog",
+      "topic": "Google DeepMind Blog",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "feed_name": "Google DeepMind Blog",
+      "published_at": "Thu, 10 Dec 2026 13:59:25 +0000",
+      "reason": "官方技术博客 RSS: Google DeepMind Blog"
+    },
+    {
+      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "source": "blog",
+      "topic": "Google DeepMind Blog",
+      "title": "Genie 4 is now available",
+      "description": "",
+      "feed_name": "Google DeepMind Blog",
+      "published_at": "Wed, 18 Nov 2026 18:13:42 +0000",
+      "reason": "官方技术博客 RSS: Google DeepMind Blog"
+    },
+    {
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "source": "blog",
+      "topic": "Google DeepMind Blog",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "description": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "feed_name": "Google DeepMind Blog",
+      "published_at": "Mon, 09 Nov 2026 19:51:47 +0000",
+      "reason": "官方技术博客 RSS: Google DeepMind Blog"
+    },
+    {
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+      "source": "blog",
+      "topic": "Google DeepMind Blog",
+      "title": "Genie 4: A new generation of world simulation",
+      "description": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+      "feed_name": "Google DeepMind Blog",
+      "published_at": "Tue, 27 Oct 2026 16:01:38 +0000",
+      "reason": "官方技术博客 RSS: Google DeepMind Blog"
+    },
+    {
+      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+      "source": "blog",
+      "topic": "Google DeepMind Blog",
+      "title": "Beyond tree cover: mapping the world’s forest types",
+      "description": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+      "feed_name": "Google DeepMind Blog",
+      "published_at": "Thu, 22 Oct 2026 14:30:24 +0000",
+      "reason": "官方技术博客 RSS: Google DeepMind Blog"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind",
+      "source": "x_channel",
+      "topic": "Video & World Model Lab",
+      "title": "@GoogleDeepMind",
+      "description": "Genie 2 / Genie 3 / Veo 可交互世界模型与可控视频生成核心团队",
+      "published_at": "2026-12-14T03:08:18.119489+00:00",
+      "reason": "重点实验室/研究者视频动态巡检源: Genie 2 / Genie 3 / Veo 可交互世界模型与可控视频生成核心团队"
+    },
+    {
+      "url": "https://x.com/NVIDIAAIDev",
+      "source": "x_channel",
+      "topic": "Video & World Model Lab",
+      "title": "@NVIDIAAIDev",
+      "description": "NVIDIA Cosmos 物理 AI 世界基础模型与 GEN3C 3D 相机控制",
+      "published_at": "2026-12-14T03:08:18.119489+00:00",
+      "reason": "重点实验室/研究者视频动态巡检源: NVIDIA Cosmos 物理 AI 世界基础模型与 GEN3C 3D 相机控制"
+    },
+    {
+      "url": "https://x.com/Alibaba_Qwen",
+      "source": "x_channel",
+      "topic": "Video & World Model Lab",
+      "title": "@Alibaba_Qwen",
+      "description": "通义万相 Wan2.1 / Tora 轨迹可控视频生成开源生态",
+      "published_at": "2026-12-14T03:08:18.119489+00:00",
+      "reason": "重点实验室/研究者视频动态巡检源: 通义万相 Wan2.1 / Tora 轨迹可控视频生成开源生态"
+    },
+    {
+      "url": "https://x.com/OpenAI",
+      "source": "x_channel",
+      "topic": "Video & World Model Lab",
+      "title": "@OpenAI",
+      "description": "Sora 时空 Patch 视频世界模拟器演进动态",
+      "published_at": "2026-12-14T03:08:18.119489+00:00",
+      "reason": "重点实验室/研究者视频动态巡检源: Sora 时空 Patch 视频世界模拟器演进动态"
+    },
+    {
+      "url": "https://x.com/runwayml",
+      "source": "x_channel",
+      "topic": "Video & World Model Lab",
+      "title": "@runwayml",
+      "description": "Gen-3 / Gen-4 相机运动控制与通用世界模型研究",
+      "published_at": "2026-12-14T03:08:18.119489+00:00",
+      "reason": "重点实验室/研究者视频动态巡检源: Gen-3 / Gen-4 相机运动控制与通用世界模型研究"
+    },
+    {
+      "url": "https://x.com/WorldLabsAI",
+      "source": "x_channel",
+      "topic": "Video & World Model Lab",
+      "title": "@WorldLabsAI",
+      "description": "李飞飞团队空间智能 (Spatial Intelligence) 与可交互 3D 世界生成",
+      "published_at": "2026-12-14T03:08:18.119489+00:00",
+      "reason": "重点实验室/研究者视频动态巡检源: 李飞飞团队空间智能 (Spatial Intelligence) 与可交互 3D 世界生成"
+    },
+    {
+      "url": "https://x.com/Wayve_ai",
+      "source": "x_channel",
+      "topic": "Video & World Model Lab",
+      "title": "@Wayve_ai",
+      "description": "GAIA-1 / GAIA-2 自动驾驶动作条件视频世界模型",
+      "published_at": "2026-12-14T03:08:18.119489+00:00",
+      "reason": "重点实验室/研究者视频动态巡检源: GAIA-1 / GAIA-2 自动驾驶动作条件视频世界模型"
+    },
+    {
+      "url": "https://x.com/_akhaliq",
+      "source": "x_channel",
+      "topic": "Video & World Model Lab",
+      "title": "@_akhaliq",
+      "description": "每日 arXiv 顶会可控视频生成与世界模型高热论文速递",
+      "published_at": "2026-12-14T03:08:18.119489+00:00",
+      "reason": "重点实验室/研究者视频动态巡检源: 每日 arXiv 顶会可控视频生成与世界模型高热论文速递"
+    }
+  ]
+}

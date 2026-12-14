@@ -1,0 +1,2118 @@
+{
+  "updated_at": "2026-12-14T03:09:19.429648+00:00",
+  "counts": {
+    "pending": 26,
+    "confirmed": 10,
+    "done": 8,
+    "rejected": 6
+  },
+  "items": [
+    {
+      "id": "q-intel-github-8f995ee090",
+      "content_type": "repo",
+      "status": "done",
+      "tier": "P0",
+      "modality": "World Models",
+      "source": "github",
+      "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
+      "title": "Tencent-Hunyuan/HY-WorldPlay · 世界模型与状态预测开源仓库",
+      "title_en": "Tencent-Hunyuan/HY-WorldPlay",
+      "summary": "GitHub 开源项目（★ 1,648），聚焦世界模型与状态预测方向。HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency",
+      "summary_en": "HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency",
+      "tags": [
+        "World Models",
+        "Interactive Simulation",
+        "Open Source",
+        "世界模型",
+        "交互式环境"
+      ],
+      "scores": {
+        "novelty": 9.1,
+        "freshness": 9.2,
+        "relevance": 8.1,
+        "impact": 10.0,
+        "total": 9.0
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 2,
+        "reason": "高优信号 (World Models, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": 1648,
+        "forks": 148,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-11-25T05:55:53+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": "2026-12-14T03:09:19.426139+00:00",
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-x_channel-ff7fc9ebbc",
+      "content_type": "video",
+      "status": "done",
+      "tier": "P0",
+      "modality": "World Models",
+      "source": "x_channel",
+      "url": "https://x.com/NVIDIAAIDev",
+      "title": "@NVIDIAAIDev · 实验室前沿视频巡检源",
+      "title_en": "@NVIDIAAIDev · Tracked Research Feed",
+      "summary": "NVIDIA Cosmos 物理 AI 世界基础模型与 GEN3C 3D 相机控制",
+      "summary_en": "Tracked research channel for controllable video generation and world models: @NVIDIAAIDev.",
+      "tags": [
+        "World Models",
+        "3D Consistency",
+        "Lab Signal",
+        "世界模型",
+        "3D一致性"
+      ],
+      "scores": {
+        "novelty": 9.1,
+        "freshness": 10.0,
+        "relevance": 8.1,
+        "impact": 9.1,
+        "total": 9.0
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 2,
+        "reason": "高优信号 (World Models, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-14T03:08:18.119489+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": "2026-12-14T03:09:19.426139+00:00",
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-x_channel-334a4a3e84",
+      "content_type": "video",
+      "status": "done",
+      "tier": "P0",
+      "modality": "Motion Trajectory",
+      "source": "x_channel",
+      "url": "https://x.com/Alibaba_Qwen",
+      "title": "@Alibaba_Qwen · 实验室前沿视频巡检源",
+      "title_en": "@Alibaba_Qwen · Tracked Research Feed",
+      "summary": "通义万相 Wan2.1 / Tora 轨迹可控视频生成开源生态",
+      "summary_en": "Tracked research channel for controllable video generation and world models: @Alibaba_Qwen.",
+      "tags": [
+        "Motion Trajectory",
+        "Video DiT",
+        "Lab Signal",
+        "轨迹控制",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 9.1,
+        "freshness": 10.0,
+        "relevance": 8.1,
+        "impact": 9.1,
+        "total": 9.0
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 2,
+        "reason": "高优信号 (Motion Trajectory, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-14T03:08:18.119489+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": "2026-12-14T03:09:19.426139+00:00",
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-paper-e061ffe58e",
+      "content_type": "paper",
+      "status": "done",
+      "tier": "P0",
+      "modality": "Motion Trajectory",
+      "source": "paper",
+      "url": "https://arxiv.org/abs/2612.10325",
+      "title": "[2612.10325] Source Motion Forcing for Trajectory-Consistent Causal Video Generation",
+      "title_en": "Source Motion Forcing for Trajectory-Consistent Causal Video Generation",
+      "summary": "arXiv 前沿论文（Kai Wu, Lesi Wei, Xinji Tan），切入运动轨迹与光流引导：Block-causal autoregressive (AR) video diffusion is widely adopted for streaming generation and world modeling because it pairs parallel teacher-forcing flow matching (FM) during training with key-value (KV) caching at i",
+      "summary_en": "Block-causal autoregressive (AR) video diffusion is widely adopted for streaming generation and world modeling because it pairs parallel teacher-forcing flow matching (FM) during training with key-value (KV) caching at inference. However, FM supervises denoising only at noisy future destinations, propagating gradients to clean historical object tokens solely through cross-chunk attention and leaving the source states",
+      "tags": [
+        "Motion Trajectory",
+        "World Models",
+        "Video DiT",
+        "arXiv Paper",
+        "轨迹控制",
+        "世界模型"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 9.7,
+        "relevance": 9.6,
+        "impact": 6.8,
+        "total": 8.7
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 3,
+        "reason": "高优信号 (Motion Trajectory) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-07T04:39:05+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": "2026-12-14T03:09:19.426139+00:00",
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-paper-151ffba5a0",
+      "content_type": "paper",
+      "status": "done",
+      "tier": "P0",
+      "modality": "Motion Trajectory",
+      "source": "paper",
+      "url": "https://arxiv.org/abs/2611.40621",
+      "title": "[2611.40621] ActTrail: Action-Faithful Video World Modeling with Predicted Point Trajectories",
+      "title_en": "ActTrail: Action-Faithful Video World Modeling with Predicted Point Trajectories",
+      "summary": "arXiv 前沿论文（Ao Tian, Yibo Qiu, Shu'ang Sun），切入运动轨迹与光流引导：Video world models enable robots to anticipate action consequences, yet visually realistic predictions can still depict motion that differs from actual execution. We introduce ActTrail, which predicts cumulative 2D displ",
+      "summary_en": "Video world models enable robots to anticipate action consequences, yet visually realistic predictions can still depict motion that differs from actual execution. We introduce ActTrail, which predicts cumulative 2D displacements for a dense set of initial-frame points from an initial RGB image and an action sequence. This translates low-dimensional robot controls into explicit multi-step motion guidance for video gen",
+      "tags": [
+        "Motion Trajectory",
+        "World Models",
+        "Physical AI",
+        "arXiv Paper",
+        "轨迹控制",
+        "世界模型"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 9.4,
+        "relevance": 9.6,
+        "impact": 6.8,
+        "total": 8.6
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 3,
+        "reason": "高优信号 (Motion Trajectory) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-11-30T07:50:00+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": "2026-12-14T03:09:19.426139+00:00",
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-github-29a9b9fa66",
+      "content_type": "repo",
+      "status": "done",
+      "tier": "P0",
+      "modality": "World Models",
+      "source": "github",
+      "url": "https://github.com/nvidia-cosmos/cosmos-predict2.5",
+      "title": "nvidia-cosmos/cosmos-predict2.5 · 世界模型与状态预测开源仓库",
+      "title_en": "nvidia-cosmos/cosmos-predict2.5",
+      "summary": "GitHub 开源项目（★ 1,410），聚焦世界模型与状态预测方向。Cosmos-Predict2.5, the latest version of the Cosmos World Foundation Models (WFMs) family, specialized for simulating and predicting the future state of the world in the form of video.",
+      "summary_en": "Cosmos-Predict2.5, the latest version of the Cosmos World Foundation Models (WFMs) family, specialized for simulating and predicting the future state of the world in the form of video.",
+      "tags": [
+        "World Models",
+        "Open Source",
+        "Controllable Video",
+        "世界模型"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 9.9,
+        "relevance": 6.7,
+        "impact": 10.0,
+        "total": 8.5
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 1,
+        "reason": "高优信号 (World Models, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": 1410,
+        "forks": 202,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-10T15:43:00+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": "2026-12-14T03:09:19.426139+00:00",
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-blog-d17d13a000",
+      "content_type": "blog",
+      "status": "done",
+      "tier": "P0",
+      "modality": "World Models",
+      "source": "blog",
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+      "title": "[Google DeepMind Blog] Genie 4: A new generation of world simulation",
+      "title_en": "Genie 4: A new generation of world simulation",
+      "summary": "来自 Google DeepMind Blog 的官方技术动态（P0 级跟进）：Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+      "summary_en": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+      "tags": [
+        "World Models",
+        "Interactive Simulation",
+        "Tech Blog",
+        "世界模型",
+        "交互式环境"
+      ],
+      "scores": {
+        "novelty": 9.1,
+        "freshness": 8.2,
+        "relevance": 8.1,
+        "impact": 8.8,
+        "total": 8.5
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 2,
+        "reason": "高优信号 (World Models, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-10-27T16:01:38+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": "2026-12-14T03:09:19.426139+00:00",
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-x_channel-ad29efdd1d",
+      "content_type": "video",
+      "status": "done",
+      "tier": "P0",
+      "modality": "Interactive Simulation",
+      "source": "x_channel",
+      "url": "https://x.com/GoogleDeepMind",
+      "title": "@GoogleDeepMind · 实验室前沿视频巡检源",
+      "title_en": "@GoogleDeepMind · Tracked Research Feed",
+      "summary": "Genie 2 / Genie 3 / Veo 可交互世界模型与可控视频生成核心团队",
+      "summary_en": "Tracked research channel for controllable video generation and world models: @GoogleDeepMind.",
+      "tags": [
+        "Interactive Simulation",
+        "Lab Signal",
+        "Controllable Video",
+        "交互式环境"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 10.0,
+        "relevance": 6.7,
+        "impact": 9.1,
+        "total": 8.4
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 1,
+        "reason": "高优信号 (Interactive Simulation, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-14T03:08:18.119489+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": "2026-12-14T03:09:19.426139+00:00",
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-x_channel-ee9bc07033",
+      "content_type": "video",
+      "status": "confirmed",
+      "tier": "P0",
+      "modality": "3D Consistency",
+      "source": "x_channel",
+      "url": "https://x.com/WorldLabsAI",
+      "title": "@WorldLabsAI · 实验室前沿视频巡检源",
+      "title_en": "@WorldLabsAI · Tracked Research Feed",
+      "summary": "李飞飞团队空间智能 (Spatial Intelligence) 与可交互 3D 世界生成",
+      "summary_en": "Tracked research channel for controllable video generation and world models: @WorldLabsAI.",
+      "tags": [
+        "3D Consistency",
+        "Lab Signal",
+        "Controllable Video",
+        "3D一致性"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 10.0,
+        "relevance": 6.7,
+        "impact": 9.1,
+        "total": 8.4
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 1,
+        "reason": "高优信号 (3D Consistency, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-14T03:08:18.119489+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-x_channel-4e8f10c21a",
+      "content_type": "video",
+      "status": "confirmed",
+      "tier": "P0",
+      "modality": "World Models",
+      "source": "x_channel",
+      "url": "https://x.com/Wayve_ai",
+      "title": "@Wayve_ai · 实验室前沿视频巡检源",
+      "title_en": "@Wayve_ai · Tracked Research Feed",
+      "summary": "GAIA-1 / GAIA-2 自动驾驶动作条件视频世界模型",
+      "summary_en": "Tracked research channel for controllable video generation and world models: @Wayve_ai.",
+      "tags": [
+        "World Models",
+        "Lab Signal",
+        "Controllable Video",
+        "世界模型"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 10.0,
+        "relevance": 6.7,
+        "impact": 9.1,
+        "total": 8.4
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 1,
+        "reason": "高优信号 (World Models, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-14T03:08:18.119489+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-github-83f43f9651",
+      "content_type": "repo",
+      "status": "confirmed",
+      "tier": "P0",
+      "modality": "Interactive Simulation",
+      "source": "github",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager",
+      "title": "Tencent-Hunyuan/HunyuanWorld-Voyager · 动作条件交互式世界模型开源仓库",
+      "title_en": "Tencent-Hunyuan/HunyuanWorld-Voyager",
+      "summary": "GitHub 开源项目（★ 1,618），聚焦动作条件交互式世界模型方向。Voyager is an interactive RGBD video generation model conditioned on camera input, and supports real-time 3D reconstruction.",
+      "summary_en": "Voyager is an interactive RGBD video generation model conditioned on camera input, and supports real-time 3D reconstruction.",
+      "tags": [
+        "Interactive Simulation",
+        "Open Source",
+        "Controllable Video",
+        "交互式环境"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 9.2,
+        "relevance": 6.7,
+        "impact": 10.0,
+        "total": 8.3
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 1,
+        "reason": "高优信号 (Interactive Simulation, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": 1618,
+        "forks": 169,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-11-25T06:01:05+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-github-78d8e123e0",
+      "content_type": "repo",
+      "status": "confirmed",
+      "tier": "P0",
+      "modality": "World Models",
+      "source": "github",
+      "url": "https://github.com/AlayaLab/Evoke",
+      "title": "AlayaLab/Evoke · 世界模型与状态预测开源仓库",
+      "title_en": "AlayaLab/Evoke",
+      "summary": "GitHub 开源项目（★ 1,033），聚焦世界模型与状态预测方向。Official implementation of EVOKE: Endless Interactive World with Bounded State and Long-Horizon Supervision. A three-step, CFG-free interactive world model. SOTA   on WBench.",
+      "summary_en": "Official implementation of EVOKE: Endless Interactive World with Bounded State and Long-Horizon Supervision. A three-step, CFG-free interactive world model. SOTA   on WBench.",
+      "tags": [
+        "World Models",
+        "Interactive Simulation",
+        "Open Source",
+        "世界模型",
+        "交互式环境"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 8.7,
+        "relevance": 8.1,
+        "impact": 8.8,
+        "total": 8.2
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 2,
+        "reason": "高优信号 (World Models) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": 1033,
+        "forks": 12,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-11-10T12:32:29+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-blog-ff9bfd5be0",
+      "content_type": "blog",
+      "status": "confirmed",
+      "tier": "P0",
+      "modality": "3D Consistency",
+      "source": "blog",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "title": "[NVIDIA Developer Blog] NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "title_en": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "summary": "来自 NVIDIA Developer Blog 的官方技术动态（P0 级跟进）：The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey &amp; Company. As space-based applications and services expand,...",
+      "summary_en": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey &amp; Company. As space-based applications and services expand,...",
+      "tags": [
+        "3D Consistency",
+        "Tech Blog",
+        "Controllable Video",
+        "3D一致性"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 9.5,
+        "relevance": 6.7,
+        "impact": 8.8,
+        "total": 8.2
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 1,
+        "reason": "高优信号 (3D Consistency, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-01T19:40:00+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-paper-bb2c4b0342",
+      "content_type": "paper",
+      "status": "confirmed",
+      "tier": "P0",
+      "modality": "3D Consistency",
+      "source": "paper",
+      "url": "https://arxiv.org/abs/2612.16999",
+      "title": "[2612.16999] Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision",
+      "title_en": "Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision",
+      "summary": "arXiv 前沿论文（Ahmed Bourouis, Savas Ozkan, Alaa Eddine Mazouz），切入3D 空间一致性视频生成：Video diffusion transformers (DiTs), trained on large-scale video data, have been shown to encode rich 3D spatial priors. We show that this latent understanding can be made explicit for novel view synthesis through two l",
+      "summary_en": "Video diffusion transformers (DiTs), trained on large-scale video data, have been shown to encode rich 3D spatial priors. We show that this latent understanding can be made explicit for novel view synthesis through two lightweight interventions: (1) parallel camera attention adapters that inject relative camera geometry directly into attention through camera-aware positional encoding. (2) a sparse correspondence loss",
+      "tags": [
+        "3D Consistency",
+        "Video DiT",
+        "arXiv Paper",
+        "3D一致性",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 9.9,
+        "relevance": 8.1,
+        "impact": 6.8,
+        "total": 8.1
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 2,
+        "reason": "高优信号 (3D Consistency) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-10T16:06:21+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-paper-bf03b60ccc",
+      "content_type": "paper",
+      "status": "confirmed",
+      "tier": "P0",
+      "modality": "Motion Trajectory",
+      "source": "paper",
+      "url": "https://arxiv.org/abs/2612.13017",
+      "title": "[2612.13017] Trajectory-Aware Precision Scheduling for FP4 Attention in Video Diffusion Transformers",
+      "title_en": "Trajectory-Aware Precision Scheduling for FP4 Attention in Video Diffusion Transformers",
+      "summary": "arXiv 前沿论文（Jingru Li, Zhi Chen），切入运动轨迹与光流引导：Under a fixed budget of higher-precision attention calls, which denoising steps should receive them? We introduce Trajectory-Aware Precision Scheduling (TAPS), a training-free method for FP4 attention in video diffusion ",
+      "summary_en": "Under a fixed budget of higher-precision attention calls, which denoising steps should receive them? We introduce Trajectory-Aware Precision Scheduling (TAPS), a training-free method for FP4 attention in video diffusion transformers. An exact terminal-error decomposition and a state-conditioned propagation bound show that placements with the same immediate attention-error norm can leave different final latents: the r",
+      "tags": [
+        "Motion Trajectory",
+        "Video DiT",
+        "arXiv Paper",
+        "轨迹控制",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 9.8,
+        "relevance": 8.1,
+        "impact": 6.8,
+        "total": 8.1
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 2,
+        "reason": "高优信号 (Motion Trajectory) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-08T11:53:41+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-github-a8deab5173",
+      "content_type": "repo",
+      "status": "confirmed",
+      "tier": "P0",
+      "modality": "Motion Trajectory",
+      "source": "github",
+      "url": "https://github.com/alibaba/Tora",
+      "title": "alibaba/Tora · 运动轨迹与光流引导开源仓库",
+      "title_en": "alibaba/Tora",
+      "summary": "GitHub 开源项目（★ 1,247），聚焦运动轨迹与光流引导方向。[CVPR'25]Tora: Trajectory-oriented Diffusion Transformer for Video Generation",
+      "summary_en": "[CVPR'25]Tora: Trajectory-oriented Diffusion Transformer for Video Generation",
+      "tags": [
+        "Motion Trajectory",
+        "Video DiT",
+        "Open Source",
+        "轨迹控制",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 9.1,
+        "freshness": 5.6,
+        "relevance": 8.1,
+        "impact": 10.0,
+        "total": 8.1
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 2,
+        "reason": "高优信号 (Motion Trajectory, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": 1247,
+        "forks": 62,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-07-27T02:22:01+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-blog-0174ddbc69",
+      "content_type": "blog",
+      "status": "confirmed",
+      "tier": "P0",
+      "modality": "World Models",
+      "source": "blog",
+      "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
+      "title": "[NVIDIA Developer Blog] How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+      "title_en": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+      "summary": "来自 NVIDIA Developer Blog 的官方技术动态（P0 级跟进）：Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and...",
+      "summary_en": "Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and...",
+      "tags": [
+        "World Models",
+        "Tech Blog",
+        "Controllable Video",
+        "世界模型"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 9.3,
+        "relevance": 6.7,
+        "impact": 8.8,
+        "total": 8.1
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 1,
+        "reason": "高优信号 (World Models, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-11-25T19:30:00+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-blog-87b9643b62",
+      "content_type": "blog",
+      "status": "confirmed",
+      "tier": "P0",
+      "modality": "World Models",
+      "source": "blog",
+      "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
+      "title": "[NVIDIA Developer Blog] How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+      "title_en": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+      "summary": "来自 NVIDIA Developer Blog 的官方技术动态（P0 级跟进）：Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory. NVIDIA Cosmos 3 Nano is a world...",
+      "summary_en": "Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory. NVIDIA Cosmos 3 Nano is a world...",
+      "tags": [
+        "World Models",
+        "Tech Blog",
+        "Controllable Video",
+        "世界模型"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 9.2,
+        "relevance": 6.7,
+        "impact": 8.8,
+        "total": 8.1
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 1,
+        "reason": "高优信号 (World Models, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-11-24T18:44:05+00:00",
+      "confirmed_at": "2026-12-14T03:09:19.426139+00:00",
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-blog-652211f5c0",
+      "content_type": "blog",
+      "status": "pending",
+      "tier": "P0",
+      "modality": "Interactive Simulation",
+      "source": "blog",
+      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "title": "[Google DeepMind Blog] Genie 4 is now available",
+      "title_en": "Genie 4 is now available",
+      "summary": "来自 Google DeepMind Blog 的官方技术动态（P0 级跟进）：",
+      "summary_en": "Technical update from Google DeepMind Blog.",
+      "tags": [
+        "Interactive Simulation",
+        "Tech Blog",
+        "Controllable Video",
+        "交互式环境"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 9.0,
+        "relevance": 6.7,
+        "impact": 8.8,
+        "total": 8.1
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 1,
+        "reason": "高优信号 (Interactive Simulation, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-11-18T18:13:42+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-paper-6dd219fe25",
+      "content_type": "paper",
+      "status": "pending",
+      "tier": "P0",
+      "modality": "Motion Trajectory",
+      "source": "paper",
+      "url": "https://arxiv.org/abs/2612.07976",
+      "title": "[2612.07976] Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+      "title_en": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+      "summary": "arXiv 前沿论文（Alican Karaomer, Yordanka Velikova, Liming Kuang），切入运动轨迹与光流引导：Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, ma",
+      "summary_en": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models. A",
+      "tags": [
+        "Motion Trajectory",
+        "World Models",
+        "arXiv Paper",
+        "轨迹控制",
+        "世界模型"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 9.6,
+        "relevance": 8.1,
+        "impact": 6.8,
+        "total": 8.0
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 2,
+        "reason": "高优信号 (Motion Trajectory) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-04T18:59:07+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-paper-76ce5c771e",
+      "content_type": "paper",
+      "status": "pending",
+      "tier": "P0",
+      "modality": "Motion Trajectory",
+      "source": "paper",
+      "url": "https://arxiv.org/abs/2611.40662",
+      "title": "[2611.40662] CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video",
+      "title_en": "CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video",
+      "summary": "arXiv 前沿论文（Sangjun Noh, Jongwon Kim, Dongwoo Nam），切入运动轨迹与光流引导：Reconstructing how two hands and a manipulated object move together in 3D is central to understanding hand-object interaction (HOI) and to transferring human manipulation to robots. For robots learning from human videos,",
+      "summary_en": "Reconstructing how two hands and a manipulated object move together in 3D is central to understanding hand-object interaction (HOI) and to transferring human manipulation to robots. For robots learning from human videos, the object trajectory is particularly important. While hand estimators already perform well, the object is often occluded by the hands and remains hard to track. Single-frame methods lose consistency",
+      "tags": [
+        "Motion Trajectory",
+        "Physical AI",
+        "arXiv Paper",
+        "轨迹控制",
+        "物理AI"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 9.4,
+        "relevance": 8.1,
+        "impact": 6.8,
+        "total": 8.0
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 2,
+        "reason": "高优信号 (Motion Trajectory) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-11-30T08:24:34+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-github-628f6cc64d",
+      "content_type": "repo",
+      "status": "pending",
+      "tier": "P0",
+      "modality": "World Models",
+      "source": "github",
+      "url": "https://github.com/AlayaLab/AlayaWorld",
+      "title": "AlayaLab/AlayaWorld · 世界模型与状态预测开源仓库",
+      "title_en": "AlayaLab/AlayaWorld",
+      "summary": "GitHub 开源项目（★ 815），聚焦世界模型与状态预测方向。Full-stack open-source interactive long-horizon world model.",
+      "summary_en": "Full-stack open-source interactive long-horizon world model.",
+      "tags": [
+        "World Models",
+        "Interactive Simulation",
+        "Open Source",
+        "世界模型",
+        "交互式环境"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 8.2,
+        "relevance": 8.1,
+        "impact": 8.6,
+        "total": 8.0
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 2,
+        "reason": "高优信号 (World Models) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": 815,
+        "forks": 42,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-10-28T10:21:11+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-blog-a98763b80c",
+      "content_type": "blog",
+      "status": "pending",
+      "tier": "P0",
+      "modality": "Physical AI",
+      "source": "blog",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "title": "[Google DeepMind Blog] Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "title_en": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "summary": "来自 Google DeepMind Blog 的官方技术动态（P0 级跟进）：Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "summary_en": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "tags": [
+        "Physical AI",
+        "Tech Blog",
+        "Controllable Video",
+        "物理AI"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 8.7,
+        "relevance": 6.7,
+        "impact": 8.8,
+        "total": 8.0
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 1,
+        "reason": "高优信号 (Physical AI, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-11-09T19:51:47+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-github-4183c1bb89",
+      "content_type": "repo",
+      "status": "pending",
+      "tier": "P0",
+      "modality": "World Models",
+      "source": "github",
+      "url": "https://github.com/shengshu-ai/minWM",
+      "title": "shengshu-ai/minWM · 世界模型与状态预测开源仓库",
+      "title_en": "shengshu-ai/minWM",
+      "summary": "GitHub 开源项目（★ 882），聚焦世界模型与状态预测方向。A Minimal and Elegant Framework & Tutorial for Real-Time Interactive World Models",
+      "summary_en": "A Minimal and Elegant Framework & Tutorial for Real-Time Interactive World Models",
+      "tags": [
+        "World Models",
+        "Interactive Simulation",
+        "Open Source",
+        "世界模型",
+        "交互式环境"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 6.7,
+        "relevance": 8.1,
+        "impact": 8.7,
+        "total": 7.7
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 2,
+        "reason": "高优信号 (World Models) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": 882,
+        "forks": 37,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-09-10T09:07:09+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-x_channel-d61ffc3816",
+      "content_type": "video",
+      "status": "pending",
+      "tier": "P0",
+      "modality": "Lab Signal",
+      "source": "x_channel",
+      "url": "https://x.com/OpenAI",
+      "title": "@OpenAI · 实验室前沿视频巡检源",
+      "title_en": "@OpenAI · Tracked Research Feed",
+      "summary": "Sora 时空 Patch 视频世界模拟器演进动态",
+      "summary_en": "Tracked research channel for controllable video generation and world models: @OpenAI.",
+      "tags": [
+        "Lab Signal",
+        "Controllable Video",
+        "Generative Simulation"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 10.0,
+        "relevance": 5.2,
+        "impact": 9.1,
+        "total": 7.7
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 0,
+        "reason": "高优信号 (Lab Signal, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-14T03:08:18.119489+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-x_channel-562b150e09",
+      "content_type": "video",
+      "status": "pending",
+      "tier": "P0",
+      "modality": "Lab Signal",
+      "source": "x_channel",
+      "url": "https://x.com/runwayml",
+      "title": "@runwayml · 实验室前沿视频巡检源",
+      "title_en": "@runwayml · Tracked Research Feed",
+      "summary": "Gen-3 / Gen-4 相机运动控制与通用世界模型研究",
+      "summary_en": "Tracked research channel for controllable video generation and world models: @runwayml.",
+      "tags": [
+        "Lab Signal",
+        "Controllable Video",
+        "Generative Simulation"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 10.0,
+        "relevance": 5.2,
+        "impact": 9.1,
+        "total": 7.7
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 0,
+        "reason": "高优信号 (Lab Signal, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-14T03:08:18.119489+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-blog-a81160ac50",
+      "content_type": "blog",
+      "status": "pending",
+      "tier": "P0",
+      "modality": "Tech Blog",
+      "source": "blog",
+      "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+      "title": "[NVIDIA Developer Blog] Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+      "title_en": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+      "summary": "来自 NVIDIA Developer Blog 的官方技术动态（P0 级跟进）：Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...",
+      "summary_en": "Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...",
+      "tags": [
+        "Tech Blog",
+        "Controllable Video",
+        "Generative Simulation"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 9.8,
+        "relevance": 5.2,
+        "impact": 8.8,
+        "total": 7.6
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 0,
+        "reason": "高优信号 (Tech Blog, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-08T17:00:00+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-blog-1bfd07aab8",
+      "content_type": "blog",
+      "status": "pending",
+      "tier": "P0",
+      "modality": "Tech Blog",
+      "source": "blog",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "title": "[Google DeepMind Blog] Accurate, robust transcription for real-world audio",
+      "title_en": "Accurate, robust transcription for real-world audio",
+      "summary": "来自 Google DeepMind Blog 的官方技术动态（P0 级跟进）：",
+      "summary_en": "Technical update from Google DeepMind Blog.",
+      "tags": [
+        "Tech Blog",
+        "Controllable Video",
+        "Generative Simulation"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 9.9,
+        "relevance": 5.2,
+        "impact": 8.8,
+        "total": 7.6
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 0,
+        "reason": "高优信号 (Tech Blog, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-10T17:06:40+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-blog-59e896b56e",
+      "content_type": "blog",
+      "status": "pending",
+      "tier": "P0",
+      "modality": "Tech Blog",
+      "source": "blog",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "title": "[Google DeepMind Blog] AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "来自 Google DeepMind Blog 的官方技术动态（P0 级跟进）：AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "summary_en": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "tags": [
+        "Tech Blog",
+        "Controllable Video",
+        "Generative Simulation"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 9.9,
+        "relevance": 5.2,
+        "impact": 8.8,
+        "total": 7.6
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 0,
+        "reason": "高优信号 (Tech Blog, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-10T13:59:25+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-blog-8020e0008d",
+      "content_type": "blog",
+      "status": "pending",
+      "tier": "P0",
+      "modality": "Tech Blog",
+      "source": "blog",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+      "title": "[NVIDIA Developer Blog] How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "title_en": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "summary": "来自 NVIDIA Developer Blog 的官方技术动态（P0 级跟进）：Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...",
+      "summary_en": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...",
+      "tags": [
+        "Tech Blog",
+        "Controllable Video",
+        "Generative Simulation"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 9.6,
+        "relevance": 5.2,
+        "impact": 8.8,
+        "total": 7.5
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 0,
+        "reason": "高优信号 (Tech Blog, 头部机构) — 建议深度跟进"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-03T17:56:44+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-github-595a577975",
+      "content_type": "repo",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "Motion Trajectory",
+      "source": "github",
+      "url": "https://github.com/mbkizil/Generate-Camera-Trajectory",
+      "title": "mbkizil/Generate-Camera-Trajectory · 运动轨迹与光流引导开源仓库",
+      "title_en": "mbkizil/Generate-Camera-Trajectory",
+      "summary": "GitHub 开源项目（★ 6），聚焦运动轨迹与光流引导方向。A toolkit for controllable camera trajectory generation, visualization, and large-scale randomized sampling for video generation, robotics, and 3D vision.",
+      "summary_en": "A toolkit for controllable camera trajectory generation, visualization, and large-scale randomized sampling for video generation, robotics, and 3D vision.",
+      "tags": [
+        "Motion Trajectory",
+        "Physical AI",
+        "Open Source",
+        "轨迹控制",
+        "物理AI"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 6.7,
+        "relevance": 8.1,
+        "impact": 3.9,
+        "total": 6.7
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 2,
+        "reason": "常规高相关动态 (Motion Trajectory) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": 6,
+        "forks": 0,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-09-08T15:36:58+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-github-88371e1fa2",
+      "content_type": "repo",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "Interactive Simulation",
+      "source": "github",
+      "url": "https://github.com/maleeka-raddygala/action-ltx-driving-world-model",
+      "title": "maleeka-raddygala/action-ltx-driving-world-model · 动作条件交互式世界模型开源仓库",
+      "title_en": "maleeka-raddygala/action-ltx-driving-world-model",
+      "summary": "GitHub 开源项目（★ 1），聚焦动作条件交互式世界模型方向。Action-conditioned driving video generation with a pretrained video diffusion transformer and low-frequency ego-action control.",
+      "summary_en": "Action-conditioned driving video generation with a pretrained video diffusion transformer and low-frequency ego-action control.",
+      "tags": [
+        "Interactive Simulation",
+        "Video DiT",
+        "Open Source",
+        "交互式环境",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 7.4,
+        "relevance": 8.1,
+        "impact": 2.2,
+        "total": 6.5
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 2,
+        "reason": "常规高相关动态 (Interactive Simulation) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": 1,
+        "forks": 0,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-10-02T18:29:21+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-hf-87a0ff1439",
+      "content_type": "model",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "World Models",
+      "source": "hf",
+      "url": "https://huggingface.co/nvidia/Cosmos-Predict2-14B-Text2Image",
+      "title": "nvidia/Cosmos-Predict2-14B-Text2Image · 开源模型权重与推理管线",
+      "title_en": "nvidia/Cosmos-Predict2-14B-Text2Image",
+      "summary": "HuggingFace 热门模型资产（♥ 50 · 下载 57），归属世界模型与状态预测生态。",
+      "summary_en": "HuggingFace model checkpoint (50 likes, 57 downloads) in World Models.",
+      "tags": [
+        "World Models",
+        "Model Weights",
+        "Controllable Video",
+        "世界模型"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 2.5,
+        "relevance": 6.7,
+        "impact": 8.9,
+        "total": 6.5
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 1,
+        "reason": "常规高相关动态 (World Models) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": 50,
+        "downloads": 57
+      },
+      "created_at": "2025-04-22T17:32:18+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-hf-d4f5819c3d",
+      "content_type": "model",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "World Models",
+      "source": "hf",
+      "url": "https://huggingface.co/nvidia/Cosmos-Predict2.5-14B",
+      "title": "nvidia/Cosmos-Predict2.5-14B · 开源模型权重与推理管线",
+      "title_en": "nvidia/Cosmos-Predict2.5-14B",
+      "summary": "HuggingFace 热门模型资产（♥ 34 · 下载 2,781），归属世界模型与状态预测生态。",
+      "summary_en": "HuggingFace model checkpoint (34 likes, 2,781 downloads) in World Models.",
+      "tags": [
+        "World Models",
+        "Model Weights",
+        "Controllable Video",
+        "世界模型"
+      ],
+      "scores": {
+        "novelty": 8.2,
+        "freshness": 2.5,
+        "relevance": 6.7,
+        "impact": 8.8,
+        "total": 6.4
+      },
+      "signals": {
+        "known_lab": true,
+        "keyword_hits": 1,
+        "reason": "常规高相关动态 (World Models) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": 34,
+        "downloads": 2781
+      },
+      "created_at": "2025-09-05T22:27:05+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-github-427fc981d7",
+      "content_type": "repo",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "World Models",
+      "source": "github",
+      "url": "https://github.com/WANGAndyYucheng/Awesome-Video-to-World-Action-Models",
+      "title": "WANGAndyYucheng/Awesome-Video-to-World-Action-Models · 世界模型与状态预测开源仓库",
+      "title_en": "WANGAndyYucheng/Awesome-Video-to-World-Action-Models",
+      "summary": "GitHub 开源项目（★ 1），聚焦世界模型与状态预测方向。Curated papers on turning video foundation models into world models and world action models (WAMs).",
+      "summary_en": "Curated papers on turning video foundation models into world models and world action models (WAMs).",
+      "tags": [
+        "World Models",
+        "Open Source",
+        "Controllable Video",
+        "世界模型"
+      ],
+      "scores": {
+        "novelty": 6.4,
+        "freshness": 9.0,
+        "relevance": 6.7,
+        "impact": 2.2,
+        "total": 6.3
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 1,
+        "reason": "常规高相关动态 (World Models) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": 1,
+        "forks": 0,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-11-19T08:49:40+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-hf-5448762fc0",
+      "content_type": "model",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "Video DiT",
+      "source": "hf",
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-14B",
+      "title": "Wan-AI/Wan2.1-T2V-14B · 开源模型权重与推理管线",
+      "title_en": "Wan-AI/Wan2.1-T2V-14B",
+      "summary": "HuggingFace 热门模型资产（♥ 1,606 · 下载 165,596），归属视频扩散 Transformer 底座生态。",
+      "summary_en": "HuggingFace model checkpoint (1,606 likes, 165,596 downloads) in Video DiT.",
+      "tags": [
+        "Video DiT",
+        "Model Weights",
+        "Controllable Video",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 6.4,
+        "freshness": 2.5,
+        "relevance": 6.7,
+        "impact": 10.0,
+        "total": 6.2
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 1,
+        "reason": "常规高相关动态 (Video DiT) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": 1606,
+        "downloads": 165596
+      },
+      "created_at": "2025-02-25T07:26:34+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-hf-ead1d66c4d",
+      "content_type": "model",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "Video DiT",
+      "source": "hf",
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B",
+      "title": "Wan-AI/Wan2.1-T2V-1.3B · 开源模型权重与推理管线",
+      "title_en": "Wan-AI/Wan2.1-T2V-1.3B",
+      "summary": "HuggingFace 热门模型资产（♥ 713 · 下载 99,613），归属视频扩散 Transformer 底座生态。",
+      "summary_en": "HuggingFace model checkpoint (713 likes, 99,613 downloads) in Video DiT.",
+      "tags": [
+        "Video DiT",
+        "Model Weights",
+        "Controllable Video",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 6.4,
+        "freshness": 2.5,
+        "relevance": 6.7,
+        "impact": 10.0,
+        "total": 6.2
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 1,
+        "reason": "常规高相关动态 (Video DiT) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": 713,
+        "downloads": 99613
+      },
+      "created_at": "2025-02-25T11:13:48+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-hf-a6728544be",
+      "content_type": "model",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "Video DiT",
+      "source": "hf",
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P",
+      "title": "Wan-AI/Wan2.1-I2V-14B-720P · 开源模型权重与推理管线",
+      "title_en": "Wan-AI/Wan2.1-I2V-14B-720P",
+      "summary": "HuggingFace 热门模型资产（♥ 620 · 下载 36,383），归属视频扩散 Transformer 底座生态。",
+      "summary_en": "HuggingFace model checkpoint (620 likes, 36,383 downloads) in Video DiT.",
+      "tags": [
+        "Video DiT",
+        "Model Weights",
+        "Controllable Video",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 6.4,
+        "freshness": 2.5,
+        "relevance": 6.7,
+        "impact": 9.9,
+        "total": 6.2
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 1,
+        "reason": "常规高相关动态 (Video DiT) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": 620,
+        "downloads": 36383
+      },
+      "created_at": "2025-02-25T07:57:27+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-hf-ec7b477605",
+      "content_type": "model",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "Video DiT",
+      "source": "hf",
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-VACE-14B",
+      "title": "Wan-AI/Wan2.1-VACE-14B · 开源模型权重与推理管线",
+      "title_en": "Wan-AI/Wan2.1-VACE-14B",
+      "summary": "HuggingFace 热门模型资产（♥ 523 · 下载 137,323），归属视频扩散 Transformer 底座生态。",
+      "summary_en": "HuggingFace model checkpoint (523 likes, 137,323 downloads) in Video DiT.",
+      "tags": [
+        "Video DiT",
+        "Model Weights",
+        "Controllable Video",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 6.4,
+        "freshness": 2.5,
+        "relevance": 6.7,
+        "impact": 10.0,
+        "total": 6.2
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 1,
+        "reason": "常规高相关动态 (Video DiT) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": 523,
+        "downloads": 137323
+      },
+      "created_at": "2025-05-13T07:40:37+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-hf-d9f2d689ea",
+      "content_type": "model",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "Video DiT",
+      "source": "hf",
+      "url": "https://huggingface.co/zai-org/CogVideoX-5b",
+      "title": "zai-org/CogVideoX-5b · 开源模型权重与推理管线",
+      "title_en": "zai-org/CogVideoX-5b",
+      "summary": "HuggingFace 热门模型资产（♥ 709 · 下载 7,432），归属视频扩散 Transformer 底座生态。",
+      "summary_en": "HuggingFace model checkpoint (709 likes, 7,432 downloads) in Video DiT.",
+      "tags": [
+        "Video DiT",
+        "Model Weights",
+        "Controllable Video",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 6.4,
+        "freshness": 2.5,
+        "relevance": 6.7,
+        "impact": 9.8,
+        "total": 6.2
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 1,
+        "reason": "常规高相关动态 (Video DiT) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": 709,
+        "downloads": 7432
+      },
+      "created_at": "2024-08-17T11:42:28+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-github-b0ae6f28bc",
+      "content_type": "repo",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "Motion Trajectory",
+      "source": "github",
+      "url": "https://github.com/zhuangsh0713/CausalMotion",
+      "title": "zhuangsh0713/CausalMotion · 运动轨迹与光流引导开源仓库",
+      "title_en": "zhuangsh0713/CausalMotion",
+      "summary": "GitHub 开源项目（★ 4），聚焦运动轨迹与光流引导方向。CausalMotion: Structured Physical Reasoning as Keyframe and Trajectory Guidance for Training-Free Video Generation",
+      "summary_en": "CausalMotion: Structured Physical Reasoning as Keyframe and Trajectory Guidance for Training-Free Video Generation",
+      "tags": [
+        "Motion Trajectory",
+        "Open Source",
+        "Controllable Video",
+        "轨迹控制"
+      ],
+      "scores": {
+        "novelty": 6.4,
+        "freshness": 7.1,
+        "relevance": 6.7,
+        "impact": 3.5,
+        "total": 6.1
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 1,
+        "reason": "常规高相关动态 (Motion Trajectory) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": 4,
+        "forks": 1,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-09-24T06:52:24+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-github-fe39588675",
+      "content_type": "repo",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "Motion Trajectory",
+      "source": "github",
+      "url": "https://github.com/MICV-yonsei/QWERTY",
+      "title": "MICV-yonsei/QWERTY · 运动轨迹与光流引导开源仓库",
+      "title_en": "MICV-yonsei/QWERTY",
+      "summary": "GitHub 开源项目（★ 2），聚焦运动轨迹与光流引导方向。[ECCV 2026] Official PyTorch Code for QWERTY: Training-Free Motion Control via Query-Warped Video Diffusion Transformers (coming soon!)",
+      "summary_en": "[ECCV 2026] Official PyTorch Code for QWERTY: Training-Free Motion Control via Query-Warped Video Diffusion Transformers (coming soon!)",
+      "tags": [
+        "Motion Trajectory",
+        "Video DiT",
+        "Open Source",
+        "轨迹控制",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 7.3,
+        "freshness": 5.0,
+        "relevance": 8.1,
+        "impact": 2.9,
+        "total": 6.1
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 2,
+        "reason": "常规高相关动态 (Motion Trajectory) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": 2,
+        "forks": 0,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-06-30T11:56:33+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-hf-dcdc3aa93e",
+      "content_type": "model",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "Video DiT",
+      "source": "hf",
+      "url": "https://huggingface.co/zai-org/CogVideoX-2b",
+      "title": "zai-org/CogVideoX-2b · 开源模型权重与推理管线",
+      "title_en": "zai-org/CogVideoX-2b",
+      "summary": "HuggingFace 热门模型资产（♥ 387 · 下载 12,324），归属视频扩散 Transformer 底座生态。",
+      "summary_en": "HuggingFace model checkpoint (387 likes, 12,324 downloads) in Video DiT.",
+      "tags": [
+        "Video DiT",
+        "Model Weights",
+        "Controllable Video",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 6.4,
+        "freshness": 2.5,
+        "relevance": 6.7,
+        "impact": 9.4,
+        "total": 6.1
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 1,
+        "reason": "常规高相关动态 (Video DiT) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": 387,
+        "downloads": 12324
+      },
+      "created_at": "2024-08-05T14:13:31+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-hf-bd42aa2eae",
+      "content_type": "model",
+      "status": "pending",
+      "tier": "P1",
+      "modality": "Video DiT",
+      "source": "hf",
+      "url": "https://huggingface.co/zai-org/CogVideoX-5b-I2V",
+      "title": "zai-org/CogVideoX-5b-I2V · 开源模型权重与推理管线",
+      "title_en": "zai-org/CogVideoX-5b-I2V",
+      "summary": "HuggingFace 热门模型资产（♥ 329 · 下载 6,744），归属视频扩散 Transformer 底座生态。",
+      "summary_en": "HuggingFace model checkpoint (329 likes, 6,744 downloads) in Video DiT.",
+      "tags": [
+        "Video DiT",
+        "Model Weights",
+        "Controllable Video",
+        "视频扩散Transformer"
+      ],
+      "scores": {
+        "novelty": 6.4,
+        "freshness": 2.5,
+        "relevance": 6.7,
+        "impact": 9.2,
+        "total": 6.1
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 1,
+        "reason": "常规高相关动态 (Video DiT) — 入待确认队列"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": 329,
+        "downloads": 6744
+      },
+      "created_at": "2024-09-16T02:57:53+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": null,
+      "reject_reason": null
+    },
+    {
+      "id": "q-intel-x_channel-0da43b032f",
+      "content_type": "video",
+      "status": "rejected",
+      "tier": "P2",
+      "modality": "Lab Signal",
+      "source": "x_channel",
+      "url": "https://x.com/_akhaliq",
+      "title": "@_akhaliq · 实验室前沿视频巡检源",
+      "title_en": "@_akhaliq · Tracked Research Feed",
+      "summary": "每日 arXiv 顶会可控视频生成与世界模型高热论文速递",
+      "summary_en": "Tracked research channel for controllable video generation and world models: @_akhaliq.",
+      "tags": [
+        "Lab Signal",
+        "Controllable Video",
+        "Generative Simulation"
+      ],
+      "scores": {
+        "novelty": 5.5,
+        "freshness": 10.0,
+        "relevance": 5.2,
+        "impact": 7.5,
+        "total": 6.9
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 0,
+        "reason": "偏离可控视频生成/世界模型核心定位，归档跳过"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-14T03:08:18.119489+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": "2026-12-14T03:09:19.426139+00:00",
+      "reject_reason": "偏离可控视频生成/世界模型核心定位，归档跳过"
+    },
+    {
+      "id": "q-intel-paper-cfca15a0db",
+      "content_type": "paper",
+      "status": "rejected",
+      "tier": "P2",
+      "modality": "arXiv Paper",
+      "source": "paper",
+      "url": "https://arxiv.org/abs/2612.14551",
+      "title": "[2612.14551] Rig Attention: Training-Free Multi-Camera Video Generation",
+      "title_en": "Rig Attention: Training-Free Multi-Camera Video Generation",
+      "summary": "arXiv 前沿论文（Or Greenberg, Michael Green, Eran Kishon），切入可控视频生成与世界模型：Text-to-video diffusion models have no notion of a multi-camera rig: separate runs from one prompt yield unrelated scenes. Training-free methods trade cross-view consistency for per-view quality: panorama methods join th",
+      "summary_en": "Text-to-video diffusion models have no notion of a multi-camera rig: separate runs from one prompt yield unrelated scenes. Training-free methods trade cross-view consistency for per-view quality: panorama methods join the views at low per-view quality under one global condition, while overlap-editing methods align only the pixels that cameras share. Shared attention across cameras, the standard training-free alternat",
+      "tags": [
+        "arXiv Paper",
+        "Controllable Video",
+        "Generative Simulation"
+      ],
+      "scores": {
+        "novelty": 5.5,
+        "freshness": 9.8,
+        "relevance": 5.2,
+        "impact": 6.8,
+        "total": 6.7
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 0,
+        "reason": "偏离可控视频生成/世界模型核心定位，归档跳过"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-09T08:22:24+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": "2026-12-14T03:09:19.426139+00:00",
+      "reject_reason": "偏离可控视频生成/世界模型核心定位，归档跳过"
+    },
+    {
+      "id": "q-intel-paper-b3271970c5",
+      "content_type": "paper",
+      "status": "rejected",
+      "tier": "P2",
+      "modality": "arXiv Paper",
+      "source": "paper",
+      "url": "https://arxiv.org/abs/2612.14144",
+      "title": "[2612.14144] What Does a Frozen Encoder Cost? A Paired, In-Domain Test of Language Adaptation on Child Head-Camera Video",
+      "title_en": "What Does a Frozen Encoder Cost? A Paired, In-Domain Test of Language Adaptation on Child Head-Camera Video",
+      "summary": "arXiv 前沿论文（Yue Yu, Jingqi Liu, Yun Wang），切入可控视频生成与世界模型：Comparisons that place child-trained vision encoders far behind web-trained ones at word learning keep the encoder frozen. We measure what freezing costs. On BabyView head-camera video, we adapt a child-trained encoder w",
+      "summary_en": "Comparisons that place child-trained vision encoders far behind web-trained ones at word learning keep the encoder frozen. We measure what freezing costs. On BabyView head-camera video, we adapt a child-trained encoder with LoRA on the utterance-frame pairs that two VLM judges mark as referential, and compare it with a frozen control: the same pipeline with the encoder frozen, read out with the best of four frozen re",
+      "tags": [
+        "arXiv Paper",
+        "Controllable Video",
+        "Generative Simulation"
+      ],
+      "scores": {
+        "novelty": 5.5,
+        "freshness": 9.8,
+        "relevance": 5.2,
+        "impact": 6.8,
+        "total": 6.7
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 0,
+        "reason": "偏离可控视频生成/世界模型核心定位，归档跳过"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-09T01:14:27+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": "2026-12-14T03:09:19.426139+00:00",
+      "reject_reason": "偏离可控视频生成/世界模型核心定位，归档跳过"
+    },
+    {
+      "id": "q-intel-paper-4823772996",
+      "content_type": "paper",
+      "status": "rejected",
+      "tier": "P2",
+      "modality": "arXiv Paper",
+      "source": "paper",
+      "url": "https://arxiv.org/abs/2612.10776",
+      "title": "[2612.10776] VidCADeau: Operation-Grounded Video-to-CAD Generation with Human-Derived Camera Motion",
+      "title_en": "VidCADeau: Operation-Grounded Video-to-CAD Generation with Human-Derived Camera Motion",
+      "summary": "arXiv 前沿论文（Husam Jubran, Jürg Alexander Schiffmann），切入可控视频生成与世界模型：Recovering editable parametric CAD models from video requires inferring not only object geometry but also the modeling operations supported by different viewpoints. We introduce VidCADeau, an operation-grounded framework",
+      "summary_en": "Recovering editable parametric CAD models from video requires inferring not only object geometry but also the modeling operations supported by different viewpoints. We introduce VidCADeau, an operation-grounded framework that generates executable CadQuery programs from moving-camera observations. Our approach combines a pose-conditioned multiview encoder with causal operation-conditioned visual retrieval, enabling an",
+      "tags": [
+        "arXiv Paper",
+        "Controllable Video",
+        "Generative Simulation"
+      ],
+      "scores": {
+        "novelty": 5.5,
+        "freshness": 9.7,
+        "relevance": 5.2,
+        "impact": 6.8,
+        "total": 6.7
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 0,
+        "reason": "偏离可控视频生成/世界模型核心定位，归档跳过"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-07T10:23:10+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": "2026-12-14T03:09:19.426139+00:00",
+      "reject_reason": "偏离可控视频生成/世界模型核心定位，归档跳过"
+    },
+    {
+      "id": "q-intel-paper-48e0d5f4a4",
+      "content_type": "paper",
+      "status": "rejected",
+      "tier": "P2",
+      "modality": "arXiv Paper",
+      "source": "paper",
+      "url": "https://arxiv.org/abs/2612.15490",
+      "title": "[2612.15490] StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "title_en": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "summary": "arXiv 前沿论文（Xuyi Yang, Xiaohan Wang, Wenhao Zhang），切入可控视频生成与世界模型：Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path",
+      "summary_en": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decou",
+      "tags": [
+        "arXiv Paper",
+        "Controllable Video",
+        "Generative Simulation"
+      ],
+      "scores": {
+        "novelty": 5.5,
+        "freshness": 9.8,
+        "relevance": 5.2,
+        "impact": 6.8,
+        "total": 6.7
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 0,
+        "reason": "偏离可控视频生成/世界模型核心定位，归档跳过"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-09T18:59:31+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": "2026-12-14T03:09:19.426139+00:00",
+      "reject_reason": "偏离可控视频生成/世界模型核心定位，归档跳过"
+    },
+    {
+      "id": "q-intel-paper-83a2979fac",
+      "content_type": "paper",
+      "status": "rejected",
+      "tier": "P2",
+      "modality": "arXiv Paper",
+      "source": "paper",
+      "url": "https://arxiv.org/abs/2612.11333",
+      "title": "[2612.11333] StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "title_en": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "summary": "arXiv 前沿论文（Hongbo Liu, Peixian Chen, Kai Zou），切入可控视频生成与世界模型：Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streaming video interaction",
+      "summary_en": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streaming video interaction has noticeably stagnated. We attribute this discrepancy to two major gaps. First, the temporal scope required by a streaming query frequently misaligns with the global context assumed in offline sett",
+      "tags": [
+        "arXiv Paper",
+        "Controllable Video",
+        "Generative Simulation"
+      ],
+      "scores": {
+        "novelty": 5.5,
+        "freshness": 9.7,
+        "relevance": 5.2,
+        "impact": 6.8,
+        "total": 6.7
+      },
+      "signals": {
+        "known_lab": false,
+        "keyword_hits": 0,
+        "reason": "偏离可控视频生成/世界模型核心定位，归档跳过"
+      },
+      "metrics": {
+        "stars": null,
+        "forks": null,
+        "likes": null,
+        "downloads": null
+      },
+      "created_at": "2026-12-07T15:45:40+00:00",
+      "confirmed_at": null,
+      "done_at": null,
+      "rejected_at": "2026-12-14T03:09:19.426139+00:00",
+      "reject_reason": "偏离可控视频生成/世界模型核心定位，归档跳过"
+    }
+  ]
+}

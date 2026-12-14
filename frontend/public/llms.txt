@@ -1,0 +1,20 @@
+# VideoWorld — Controllable Video Generation & World Models
+
+> Bilingual (Chinese & English) research knowledge & multi-source intelligence platform focused on Controllable Video Generation (Camera Pose, 3D Geometry, Motion Trajectory) and Action-Conditioned / Physical World Models.
+
+- Canonical Site: https://lkyf.github.io/videoworld/
+- 6-Round Full-Text Paper Deep Dives (8): https://lkyf.github.io/videoworld/en/papers/ | https://lkyf.github.io/videoworld/zh/papers/
+- Technical Paradigm Synthesis (6): https://lkyf.github.io/videoworld/en/news/ | https://lkyf.github.io/videoworld/zh/news/
+- 5-Source Triaged Intelligence Radar (76): https://lkyf.github.io/videoworld/en/radar/ | https://lkyf.github.io/videoworld/zh/radar/
+- 1990-2026 Evolution Lineage & Phylogeny: https://lkyf.github.io/videoworld/en/lineage/ | https://lkyf.github.io/videoworld/zh/lineage/
+- Triage Workbench & Consultation Intake: https://lkyf.github.io/videoworld/en/queue/ | https://lkyf.github.io/videoworld/en/consult/
+
+## Deep-Dive Papers
+- [Wan: Open and Advanced Large-Scale Video Generative Models](https://lkyf.github.io/videoworld/en/papers/paper-2503.20314/) (arXiv:2503.20314)
+- [Cosmos World Foundation Model Platform for Physical AI](https://lkyf.github.io/videoworld/en/papers/paper-2501.03575/) (arXiv:2501.03575)
+- [ViewCrafter: Taming Video Diffusion Models for High-fidelity Novel View Synthesis](https://lkyf.github.io/videoworld/en/papers/paper-2409.02048/) (arXiv:2409.02048)
+- [CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer](https://lkyf.github.io/videoworld/en/papers/paper-2408.06072/) (arXiv:2408.06072)
+- [Tora: Trajectory-oriented Diffusion Transformer for Video Generation](https://lkyf.github.io/videoworld/en/papers/paper-2407.21705/) (arXiv:2407.21705)
+- [Diffusion for World Modeling: Visual Details Matter in Atari](https://lkyf.github.io/videoworld/en/papers/paper-2405.12399/) (arXiv:2405.12399)
+- [CameraCtrl: Enabling Camera Control for Video Diffusion Models](https://lkyf.github.io/videoworld/en/papers/paper-2404.02101/) (arXiv:2404.02101)
+- [Genie: Generative Interactive Environments](https://lkyf.github.io/videoworld/en/papers/paper-2402.15391/) (arXiv:2402.15391)

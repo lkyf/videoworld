@@ -1,0 +1,9 @@
+[project]
+name = "videoworld"
+version = "1.0.0"
+description = "Controllable Video Generation & World Models — Deep Paper Interpretations & Multi-Source Intelligence Platform"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

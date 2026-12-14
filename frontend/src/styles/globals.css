@@ -1,0 +1,404 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --dur-fast: 150ms;
+  --ease-swift: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface-light dark:bg-surface-dark text-slate-900 dark:text-slate-100 transition-colors;
+    font-family: theme("fontFamily.sans");
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-size: 16px;
+    line-height: 1.68;
+    letter-spacing: 0;
+    word-spacing: 0.02em;
+    text-wrap: pretty;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: 0;
+    text-wrap: balance;
+  }
+
+  :lang(zh) {
+    line-break: strict;
+    word-break: break-word;
+  }
+
+  ::selection {
+    @apply bg-brand-400/30;
+  }
+}
+
+@layer components {
+  .mono-label {
+    @apply font-mono text-[11px] font-semibold uppercase tracking-[0.14em];
+  }
+
+  .card {
+    @apply rounded-xl border border-hairline-light dark:border-hairline-dark bg-white/90 dark:bg-[#131722]/90 shadow-sm;
+  }
+
+  /* High-FPS list card: no per-card backdrop-filter during scroll (RobotWorld 60fps rule) */
+  .list-card {
+    @apply relative block h-full overflow-hidden rounded-xl border border-hairline-light dark:border-hairline-dark bg-white dark:bg-[#131722];
+    transition: border-color 0.16s ease, box-shadow 0.16s ease;
+  }
+
+  .list-card:hover {
+    border-color: rgba(15, 23, 42, 0.22);
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+
+  .dark .list-card:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 6px 20px rgba(0, 0, 0, 0.36);
+  }
+
+  /* Apple rc-tabpills borderless neutral capsule */
+  .tag-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.32rem;
+    border: 0;
+    border-radius: 999px;
+    padding: 3.5px 10.5px;
+    font-size: 12px;
+    line-height: 1.45;
+    font-weight: 500;
+    white-space: nowrap;
+    color: rgba(15, 23, 42, 0.74);
+    background: rgba(15, 23, 42, 0.055);
+    transition: background-color var(--dur-fast) var(--ease-swift), color var(--dur-fast) var(--ease-swift);
+  }
+
+  .dark .tag-chip {
+    color: rgba(241, 245, 249, 0.78);
+    background: rgba(255, 255, 255, 0.09);
+  }
+
+  button.tag-chip:hover:not(:disabled),
+  a.tag-chip:hover {
+    background: rgba(15, 23, 42, 0.1);
+    color: rgba(15, 23, 42, 0.96);
+  }
+
+  .dark button.tag-chip:hover:not(:disabled),
+  .dark a.tag-chip:hover {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+  }
+
+  .tag-chip.is-active {
+    background: #0f172a !important;
+    color: #ffffff !important;
+  }
+
+  .dark .tag-chip.is-active {
+    background: #22d3ee !important;
+    color: #081018 !important;
+    font-weight: 600;
+  }
+
+  .tag-chip--filter {
+    padding: 6px 13px;
+    font-size: 13px;
+    min-height: 32px;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-slate-900 dark:bg-brand-400 px-4 py-2.5 text-sm font-semibold text-white dark:text-slate-950 transition hover:bg-slate-800 dark:hover:bg-brand-300 disabled:opacity-50;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg border border-hairline-light dark:border-hairline-dark bg-white/70 dark:bg-white/[0.04] px-3.5 py-2 text-sm font-medium text-slate-700 dark:text-slate-200 transition hover:border-slate-300 dark:hover:border-slate-600 hover:bg-slate-100/70 dark:hover:bg-white/[0.08];
+  }
+
+  .detail-frame {
+    @apply rounded-2xl border border-hairline-light dark:border-hairline-dark bg-white dark:bg-[#121621] shadow-sm;
+  }
+}
+
+/* ── Rich Academic Deep-Dive Typography (.paper-detail-content / .blog-content) ── */
+.paper-detail-content {
+  font-size: 16.5px;
+  line-height: 1.85;
+  color: #1e293b;
+}
+
+.dark .paper-detail-content {
+  color: #e2e8f0;
+}
+
+.paper-detail-content h2 {
+  font-size: 1.42rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 2.6rem 0 1rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.1);
+  color: #0f172a;
+  scroll-margin-top: 96px;
+}
+
+.dark .paper-detail-content h2 {
+  color: #f8fafc;
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.paper-detail-content h3 {
+  font-size: 1.14rem;
+  font-weight: 650;
+  line-height: 1.4;
+  margin: 1.75rem 0 0.65rem;
+  color: #0e7490;
+  scroll-margin-top: 96px;
+}
+
+.dark .paper-detail-content h3 {
+  color: #67e8f9;
+}
+
+.paper-detail-content p {
+  margin: 1.05rem 0;
+}
+
+.paper-detail-content ul,
+.paper-detail-content ol {
+  margin: 1rem 0 1.2rem 1.4rem;
+}
+
+.paper-detail-content ul {
+  list-style-type: disc;
+}
+
+.paper-detail-content ol {
+  list-style-type: decimal;
+}
+
+.paper-detail-content li {
+  margin: 0.45rem 0;
+}
+
+.paper-detail-content strong {
+  font-weight: 650;
+  color: #0f172a;
+}
+
+.dark .paper-detail-content strong {
+  color: #ffffff;
+}
+
+.paper-detail-content .summary-box {
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.08), rgba(16, 185, 129, 0.06));
+  border: 1px solid rgba(6, 182, 212, 0.25);
+  border-radius: 14px;
+  padding: 1.35rem 1.5rem;
+  margin: 0.5rem 0 2rem;
+}
+
+.paper-detail-content .summary-box h3 {
+  margin-top: 0;
+  margin-bottom: 0.45rem;
+  font-size: 1.02rem;
+}
+
+.paper-detail-content blockquote {
+  border-left: 3.5px solid #06b6d4;
+  background: rgba(6, 182, 212, 0.06);
+  padding: 0.8rem 1.2rem;
+  margin: 1.4rem 0;
+  border-radius: 0 10px 10px 0;
+  color: #334155;
+}
+
+.dark .paper-detail-content blockquote {
+  background: rgba(34, 211, 238, 0.08);
+  color: #cbd5e1;
+}
+
+.paper-detail-content figure {
+  margin: 1.85rem 0;
+  border-radius: 12px;
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  background: #f8fafc;
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.dark .paper-detail-content figure {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: #181d2a;
+}
+
+.paper-detail-content figure img,
+.paper-detail-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+  cursor: zoom-in;
+  background: #ffffff;
+  padding: 4px;
+}
+
+.paper-detail-content figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #64748b;
+  text-align: center;
+}
+
+.dark .paper-detail-content figcaption {
+  color: #94a3b8;
+}
+
+.paper-detail-content .table-scroll-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+}
+
+.dark .paper-detail-content .table-scroll-wrap {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.paper-detail-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.paper-detail-content th,
+.paper-detail-content td {
+  padding: 0.65rem 0.9rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.dark .paper-detail-content th,
+.dark .paper-detail-content td {
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+.paper-detail-content th {
+  background: rgba(15, 23, 42, 0.04);
+  font-weight: 650;
+  color: #0f172a;
+  white-space: nowrap;
+}
+
+.dark .paper-detail-content th {
+  background: rgba(255, 255, 255, 0.06);
+  color: #f1f5f9;
+}
+
+.paper-detail-content pre:not(.mermaid):not(.echarts) {
+  position: relative;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 1.1rem 1.25rem;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-size: 0.84rem;
+  line-height: 1.6;
+  margin: 1.4rem 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.paper-detail-content code {
+  font-family: theme("fontFamily.mono");
+  font-size: 0.88em;
+}
+
+.paper-detail-content :not(pre) > code {
+  background: rgba(15, 23, 42, 0.06);
+  padding: 0.15rem 0.4rem;
+  border-radius: 5px;
+  color: #0e7490;
+}
+
+.dark .paper-detail-content :not(pre) > code {
+  background: rgba(255, 255, 255, 0.1);
+  color: #67e8f9;
+}
+
+/* Mermaid rendered diagram card — kept light-surface for universal SVG contrast */
+.mermaid-rendered {
+  position: relative;
+  margin: 1.75rem 0;
+  padding: 1.25rem;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  overflow-x: auto;
+  cursor: zoom-in;
+  display: flex;
+  justify-content: center;
+}
+
+.mermaid-rendered::after {
+  content: "🔍 Click to zoom";
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 11px;
+  color: #64748b;
+  background: rgba(241, 245, 249, 0.9);
+  padding: 2px 8px;
+  border-radius: 999px;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  pointer-events: none;
+}
+
+.mermaid-rendered:hover::after {
+  opacity: 1;
+}
+
+.echarts-rendered {
+  background: rgba(248, 250, 252, 0.85);
+  border-radius: 10px;
+  padding: 0.5rem;
+}
+
+.dark .echarts-rendered {
+  background: rgba(255, 255, 255, 0.94);
+}
+
+.paper-detail-content .golden {
+  font-size: 1.12rem;
+  font-weight: 650;
+  color: #0e7490;
+  text-align: center;
+  padding: 1.6rem 1.2rem;
+  border-top: 1.5px solid rgba(6, 182, 212, 0.35);
+  border-bottom: 1.5px solid rgba(6, 182, 212, 0.35);
+  margin: 2.5rem 0 1rem;
+  line-height: 1.6;
+}
+
+.dark .paper-detail-content .golden {
+  color: #67e8f9;
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.4rem 0;
+}

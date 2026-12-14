@@ -1,0 +1,31 @@
+name: Daily Multi-Source Discovery & Triage
+
+on:
+  schedule:
+    - cron: "15 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  discover-and-triage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Discover & Triage Multi-Source Candidates
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -r requirements.txt
+          .venv/bin/python scripts/daily_cron/discover_sources.py --days 30 --output data/discovered_candidates.json
+          .venv/bin/python scripts/daily_cron/triage_candidates.py --input data/discovered_candidates.json --radar-out data/radar.json --queue-out data/queue.json
+          .venv/bin/python scripts/generate_static_seo.py
+      - name: Commit updated intelligence feed if changed
+        run: |
+          git config user.name "videoworld-scout[bot]"
+          git config user.email "videoworld-scout[bot]@users.noreply.github.com"
+          git add data/discovered_candidates.json data/radar.json data/queue.json frontend/public/llms.txt frontend/public/sitemap.xml
+          git diff --staged --quiet || (git commit -m "chore(radar): daily 5-source discovery & 4D triage update" && git push)
