@@ -1,8 +1,7 @@
 name: Daily Multi-Source Discovery & Triage
 
 on:
-  schedule:
-    - cron: "15 2 * * *"
+  # Automatic daily scheduled collection disabled; trigger manually via Actions if needed.
   workflow_dispatch:
 
 permissions:
