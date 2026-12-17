@@ -4,7 +4,7 @@
 
 - Canonical Site: https://lkyf.github.io/videoworld/
 - 6-Round Full-Text Paper Deep Dives (9): https://lkyf.github.io/videoworld/en/papers/ | https://lkyf.github.io/videoworld/zh/papers/
-- Technical Paradigm Synthesis (6): https://lkyf.github.io/videoworld/en/news/ | https://lkyf.github.io/videoworld/zh/news/
+- Technical Paradigm Synthesis (7): https://lkyf.github.io/videoworld/en/news/ | https://lkyf.github.io/videoworld/zh/news/
 - 5-Source Triaged Intelligence Radar (76): https://lkyf.github.io/videoworld/en/radar/ | https://lkyf.github.io/videoworld/zh/radar/
 - 1990-2026 Evolution Lineage & Phylogeny: https://lkyf.github.io/videoworld/en/lineage/ | https://lkyf.github.io/videoworld/zh/lineage/
 

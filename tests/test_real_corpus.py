@@ -17,7 +17,7 @@ def test_real_corpus_boot_and_endpoints(tmp_path: Path, monkeypatch):
     with TestClient(app) as client:
         stats = client.get("/api/stats").json()
         assert stats["papers"] >= 9
-        assert stats["articles"] == 6
+        assert stats["articles"] >= 7
         assert stats["radar_total"] >= 50
 
         papers = client.get("/api/papers").json()
@@ -53,3 +53,4 @@ def test_real_corpus_boot_and_endpoints(tmp_path: Path, monkeypatch):
         assert sm.status_code == 200
         assert "paper-2501.03575" in sm.text
         assert "paper-2612.26709" in sm.text
+        assert "news-roblox-reality-first-player-preview" in sm.text
