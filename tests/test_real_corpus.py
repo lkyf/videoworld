@@ -16,14 +16,15 @@ def test_real_corpus_boot_and_endpoints(tmp_path: Path, monkeypatch):
 
     with TestClient(app) as client:
         stats = client.get("/api/stats").json()
-        assert stats["papers"] == 8
+        assert stats["papers"] >= 9
         assert stats["articles"] == 6
         assert stats["radar_total"] >= 50
 
         papers = client.get("/api/papers").json()
-        assert papers["total"] == 8
+        assert papers["total"] == stats["papers"]
 
         for pid in [
+            "paper-2612.26709",
             "paper-2503.20314",
             "paper-2501.03575",
             "paper-2409.02048",
@@ -41,6 +42,9 @@ def test_real_corpus_boot_and_endpoints(tmp_path: Path, monkeypatch):
         s_cam = client.get("/api/search?q=Plucker&lang=en").json()
         assert any(r["id"] == "paper-2404.02101" for r in s_cam["results"])
 
+        s_aura = client.get("/api/search?q=AuraWorld&lang=en").json()
+        assert any(r["id"] == "paper-2612.26709" for r in s_aura["results"])
+
         llms = client.get("/llms.txt")
         assert llms.status_code == 200
         assert "VideoWorld" in llms.text
@@ -48,3 +52,4 @@ def test_real_corpus_boot_and_endpoints(tmp_path: Path, monkeypatch):
         sm = client.get("/sitemap.xml")
         assert sm.status_code == 200
         assert "paper-2501.03575" in sm.text
+        assert "paper-2612.26709" in sm.text
