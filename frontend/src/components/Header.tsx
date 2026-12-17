@@ -49,8 +49,6 @@ export default function Header({ lang, searchCorpus }: HeaderProps) {
     { id: "lineage", label: strings["nav.lineage"], href: `/${lang}/lineage` },
     { id: "radar", label: strings["nav.radar"], href: `/${lang}/radar` },
     { id: "news", label: strings["nav.news"], href: `/${lang}/news` },
-    { id: "queue", label: strings["nav.queue"], href: `/${lang}/queue` },
-    { id: "consult", label: strings["nav.consult"], href: `/${lang}/consult` },
   ];
 
   const cleanPath = (pathname || "").replace(/^\/videoworld(?=\/|$)/, "").replace(/\/$/, "") || "/";

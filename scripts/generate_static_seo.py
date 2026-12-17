@@ -27,8 +27,7 @@ def main() -> int:
         f"- 6-Round Full-Text Paper Deep Dives ({len(papers)}): {SITE_URL}/en/papers/ | {SITE_URL}/zh/papers/\n"
         f"- Technical Paradigm Synthesis ({len(articles)}): {SITE_URL}/en/news/ | {SITE_URL}/zh/news/\n"
         f"- 5-Source Triaged Intelligence Radar ({len(radar)}): {SITE_URL}/en/radar/ | {SITE_URL}/zh/radar/\n"
-        f"- 1990-2026 Evolution Lineage & Phylogeny: {SITE_URL}/en/lineage/ | {SITE_URL}/zh/lineage/\n"
-        f"- Triage Workbench & Consultation Intake: {SITE_URL}/en/queue/ | {SITE_URL}/en/consult/\n\n"
+        f"- 1990-2026 Evolution Lineage & Phylogeny: {SITE_URL}/en/lineage/ | {SITE_URL}/zh/lineage/\n\n"
         "## Deep-Dive Papers\n"
         + "\n".join(f"- [{p['title']['en']}]({SITE_URL}/en/papers/{p['id']}/) (arXiv:{p.get('arxiv_id', '')})" for p in papers)
         + "\n"
@@ -38,7 +37,7 @@ def main() -> int:
 
     urls: list[str] = [f"{SITE_URL}/"]
     for lang in ("zh", "en"):
-        for r in ("", "/papers", "/lineage", "/radar", "/news", "/queue", "/consult"):
+        for r in ("", "/papers", "/lineage", "/radar", "/news"):
             urls.append(f"{SITE_URL}/{lang}{r}/")
         for p in papers:
             urls.append(f"{SITE_URL}/{lang}/papers/{p['id']}/")

@@ -7,7 +7,6 @@
 - Technical Paradigm Synthesis (6): https://lkyf.github.io/videoworld/en/news/ | https://lkyf.github.io/videoworld/zh/news/
 - 5-Source Triaged Intelligence Radar (76): https://lkyf.github.io/videoworld/en/radar/ | https://lkyf.github.io/videoworld/zh/radar/
 - 1990-2026 Evolution Lineage & Phylogeny: https://lkyf.github.io/videoworld/en/lineage/ | https://lkyf.github.io/videoworld/zh/lineage/
-- Triage Workbench & Consultation Intake: https://lkyf.github.io/videoworld/en/queue/ | https://lkyf.github.io/videoworld/en/consult/
 
 ## Deep-Dive Papers
 - [AuraWorld: An Agent Harness for Self-Evolving Code to World](https://lkyf.github.io/videoworld/en/papers/paper-2612.26709/) (arXiv:2612.26709)

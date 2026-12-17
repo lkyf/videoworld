@@ -61,13 +61,6 @@ export default function HomePage({ params }: { params: { lang: string } }) {
               >
                 {isZh ? "五源前沿资讯雷达" : "5-Source Intel Radar"}
               </Link>
-              <Link
-                href={`/${lang}/consult`}
-                prefetch={false}
-                className="inline-flex items-center gap-2 rounded-xl border border-emerald-400/30 bg-emerald-500/15 px-4 py-2.5 text-sm font-semibold text-emerald-200 hover:bg-emerald-500/25 transition"
-              >
-                {isZh ? "投递线索 / 技术咨询" : "Submit Signal & Consult"}
-              </Link>
             </div>
           </div>
 
@@ -207,9 +200,6 @@ export default function HomePage({ params }: { params: { lang: string } }) {
             </h2>
           </div>
           <div className="flex items-center gap-3 text-sm">
-            <Link href={`/${lang}/queue`} prefetch={false} className="btn-ghost text-xs">
-              {isZh ? "打开分诊工作台" : "Triage Workbench"}
-            </Link>
             <Link
               href={`/${lang}/radar`}
               prefetch={false}

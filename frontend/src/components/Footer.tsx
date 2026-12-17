@@ -35,11 +35,9 @@ export default function Footer({ lang }: { lang: Lang }) {
 
           <div>
             <p className="mono-label text-slate-500 dark:text-slate-400 mb-3">
-              {isZh ? "采集与咨询协作" : "PIPELINE & CONSULT"}
+              {isZh ? "开源与资源" : "OPEN SOURCE"}
             </p>
             <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-400">
-              <li><Link href={`/${lang}/queue`} prefetch={false} className="hover:text-brand-600 dark:hover:text-brand-400">{isZh ? "多维分诊工作台 (P0/P1)" : "Triage Queue Workbench"}</Link></li>
-              <li><Link href={`/${lang}/consult`} prefetch={false} className="hover:text-brand-600 dark:hover:text-brand-400">{isZh ? "技术咨询与线索投递" : "Research Consultation & Intake"}</Link></li>
               <li>
                 <a
                   href="https://github.com/lkyf/videoworld"
@@ -49,6 +47,11 @@ export default function Footer({ lang }: { lang: Lang }) {
                 >
                   GitHub · lkyf/videoworld ↗
                 </a>
+              </li>
+              <li>
+                <Link href={`/${lang}/papers`} prefetch={false} className="hover:text-brand-600 dark:hover:text-brand-400">
+                  {isZh ? "全部精读论文索引" : "All Deep-Dive Papers"}
+                </Link>
               </li>
             </ul>
           </div>

@@ -92,14 +92,12 @@ export const UI_STRINGS: Record<Lang, Record<string, string>> = {
     "nav.lineage": "演化谱系",
     "nav.radar": "资讯雷达",
     "nav.news": "专题深读",
-    "nav.queue": "分诊工作台",
-    "nav.consult": "线索与咨询",
     "search.placeholder": "搜索可控视频、相机控制、轨迹、世界模型论文与开源项目…",
     "search.empty": "未找到匹配条目，试试“CameraCtrl”、“Genie”、“Cosmos”或“相机控制”",
     "hero.badge": "CONTROLLABLE VIDEO GENERATION & WORLD MODELS",
     "hero.title": "从可控视频生成，走向可交互物理世界模拟器",
     "hero.subtitle":
-      "遵循 6 轮原文精读铁律（真实 arXiv 全文、原图、KaTeX 公式推导、Mermaid 架构与开源源码逐行映射），结合五源自动化情报分诊与研究咨询收集。",
+      "遵循 6 轮原文精读铁律（真实 arXiv 全文、原图、KaTeX 公式推导、Mermaid 架构与开源源码逐行映射），聚合可控视频生成与世界模型前沿深度解读。",
   },
   en: {
     "site.name": "VideoWorld",
@@ -109,13 +107,11 @@ export const UI_STRINGS: Record<Lang, Record<string, string>> = {
     "nav.lineage": "Lineage",
     "nav.radar": "Radar",
     "nav.news": "Synthesis",
-    "nav.queue": "Queue",
-    "nav.consult": "Consult",
     "search.placeholder": "Search camera control, trajectory DiT, interactive world models, repos…",
     "search.empty": "No matching entries. Try 'CameraCtrl', 'Genie', 'Cosmos', or 'Plucker'.",
     "hero.badge": "CONTROLLABLE VIDEO GENERATION & WORLD MODELS",
     "hero.title": "From Controllable Video Diffusion to Interactive World Simulators",
     "hero.subtitle":
-      "Rigorous 6-round full-text paper interpretations (real arXiv figures, KaTeX derivations, Mermaid architectures, and verified source-code mappings) paired with 5-source intelligence triage and research consultation.",
+      "Rigorous 6-round full-text paper interpretations (real arXiv figures, KaTeX derivations, Mermaid architectures, and verified source-code mappings) paired with 5-source research intelligence.",
   },
 };
